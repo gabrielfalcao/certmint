@@ -1,0 +1,8 @@
+{
+  "imports": {
+    "@blueprintjs/core": "npm:@blueprintjs/core@^6.17.1",
+    "normalize.css": "npm:normalize.css@^8.0.1",
+    "react": "npm:react@^19.2.7",
+    "react-dom": "npm:react-dom@^19.2.7"
+  }
+}

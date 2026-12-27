@@ -1,0 +1,4 @@
+https://docs.rs/rustls/latest/rustls/sign/struct.CertifiedKey.html#method.from_der 
+https://docs.rs/rcgen/latest/rcgen/struct.KeyPair.html#method.public_key_raw 
+https://docs.rs/rcgen/latest/rcgen/struct.Certificate.html 
+https://docs.rs/rustls-pki-types/1.12.0/rustls_pki_types/struct.CertificateDer.html#method.as_ascii

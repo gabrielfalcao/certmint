@@ -1,0 +1,98 @@
+[package]
+name = "certmint"
+version = "0.0.1"
+description = "mints TLS certificates"
+readme = "README.md"
+homepage = "https://crates.io/crates/whitebox"
+license = "MIT OR Apache-2.0"
+edition = "2024"
+autoexamples = false
+autobenches = false
+# categories = [] # https://crates.io/category_slugs
+
+[package.metadata]
+targets = [
+    # "aarch64-apple-darwin",
+    # "x86_64-unknown-linux-gnu",
+    # "aarch64-unknown-linux-gnu",
+]
+
+
+[lib]
+name = "certmint"
+path = "src/lib.rs"
+
+doctest = false
+bench = false
+
+
+[[bin]]
+name = "certmint"
+path = "src/main.rs"
+doctest = false
+bench = false
+doc = false
+test = false
+
+[dependencies]
+async-trait = "0.1.92"
+axum = { version = "0.8.9", features = ["ws", "multipart"] }
+axum-server = { version = "0.8.0", features = ["rustls", "tls-rustls"] }
+base64 = "0.23.1"
+bytes = "1.12.1"
+chrono = { version = "0.4.45", features = ["serde"] }
+clap = { version = "4.6.6", features = ["derive", "env", "string", "unicode", "wrap_help"] }
+color-eyre = { version = "0.6.5", features = ["url"] }
+debug-et-diagnostics = "0.3.1"
+eyre = "0.6.14"
+fast-glob = "1.1.0"
+fern = { version = "0.7.1", features = ["chrono", "colored"] }
+flate2 = "1.1.9"
+hex = { version = "0.4.3", features = ["serde"] }
+hickory-proto = "0.26.1"
+hickory-resolver = { version = "0.26.1", features = ["serde", "recursor", "toml", "webpki-roots", "tls-ring", "https-ring", "rustls-platform-verifier"] }
+hickory-server = { version = "0.26.1", features = ["resolver", "recursor", "tls-ring", "https-ring", "toml", "blocklist", "webpki-roots"] }
+http = "1.5.0"
+http-body = "1.1.0"
+http-body-util = { version = "0.1.5", features = ["full"] }
+hyper = { version = "1.11.0", features = ["full"] }
+hyper-util = { version = "0.1.20", features = ["full"] }
+iocore = "3.1.0"
+log = { version = "0.4.33", features = ["kv", "serde", "std"] }
+logger = "0.4.0"
+nom = "8.0.0"
+objc2-security = "0.3.2"
+owo-colors = { version = "4.3.0", features = ["supports-colors"] }
+pem = { version = "4.0.0", features = ["serde"] }
+pest = { version = "2.9.0", features = ["pretty-print"] }
+pest_derive = "2.9.0"
+pin-project-lite = "0.2.17"
+rcgen = { version = "0.14.9", features = ["crypto", "pem", "ring", "x509-parser"] }
+regex = { version = "1.13.1", features = ["use_std"] }
+reqwest = { version = "0.13.4", features = ["zstd", "stream", "socks", "json", "multipart", "hickory-dns", "deflate", "gzip", "brotli", "cookies", "form", "query", "native-tls", "blocking"] }
+rustls = { version = "0.23.43", features = ["std", "brotli", "ring", "zlib"] }
+rustls-native-certs = "0.8.4"
+rustls-pemfile = { version = "2.2.0", features = ["std"] }
+rustls-pki-types = { version = "1.15.1", features = ["std", "web", "web-time"] }
+rustls-webpki = { version = "0.103.14", features = ["ring"] }
+sanitation = "1.0.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.151", features = ["alloc", "indexmap", "preserve_order"] }
+serde_yaml = "0.9.33"
+supports-color = "3.0.2"
+thiserror = "2.0.20"
+time = { version = "0.3.55", features = ["serde", "formatting", "parsing", "serde-human-readable", "serde-well-known"] }
+tokio = { version = "1.53.1", features = ["full"] }
+toml = "0.9.8"
+toml_edit = { version = "0.23.9", features = ["debug", "serde"] }
+tower = { version = "0.5.3", features = ["tokio", "tracing", "tokio-stream", "tokio-util", "util", "full"] }
+tower-http = "0.7.0"
+tracing = { version = "0.1.44", features = ["log"] }
+tracing-subscriber = { version = "0.3.23", features = ["chrono", "serde", "json"] }
+url = { version = "2.5.8", features = ["serde"] }
+webpki = { version = "0.22.4", features = ["std"] }
+x509-parser = { version = "0.18.1", features = ["ring", "validate", "verify"] }
+
+[dev-dependencies]
+axum-test = {version = "21.0.0" }
+k9 ={version = "0.12.0" }
