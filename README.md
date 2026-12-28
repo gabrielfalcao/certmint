@@ -1,8 +1,12 @@
-# rustls-poc-pki
+# certmint
+
+streamlined TLS certificate generation
 
 ![./docs/logo-monochrome.png](./docs/logo-monochrome.png)
 
-## generate CA cert
+## Examples
+
+### generate CA cert
 
 ```shell
 cargo run gen \
