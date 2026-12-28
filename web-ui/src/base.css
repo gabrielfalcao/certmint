@@ -1,0 +1,39 @@
+@charset "utf-8";
+@font-face {
+  font-family: 'Nunito Sans';
+  src: url('../public/ttf/nunito_sans/nunitosans-variablefont_ytlc-opsz-wdth-wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+html,
+body {
+  min-height: 500px;
+  min-width: 700px;
+  height: 100%;
+}
+
+* {
+  font-family: 'Nunito Sans', "NunitoSans", 'sans-serif';
+}
+
+.field, .enableable-field {
+    margin: 30px 0 20px 0;
+}
+
+#generate-cert-btn {
+    background-color: #5FAF62;
+    border-color: #5FAF62;
+}
+
+#generate-cert-btn:hover {
+    background-color: #85CD74;
+    border-color: #85CD74;
+}
+
+.certmint-app .certmint-form input.form-control {
+    background-color: #967D5A;
+}
+.certmint-app .certmint-form input.form-control:disabled {
+    background-color: #967D5A;
+}

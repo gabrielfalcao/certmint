@@ -1,0 +1,3504 @@
+@font-face {
+  font-family:
+    'Bpmf Zihi Kai Std Regular', 'BpmfZihiKaiStdRegular',
+    'BpmfZihiKaiStd-Regular';
+  src: url('../public/ttf/bpmf_zihi_kai_std/bpmfzihikaistd-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit Thin', 'OutfitThin', 'Outfit-Thin';
+  src: url('../public/ttf/outfit/outfit-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit Bold', 'OutfitBold', 'Outfit-Bold';
+  src: url('../public/ttf/outfit/static/outfit-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit Regular', 'OutfitRegular', 'Outfit-Regular';
+  src: url('../public/ttf/outfit/static/outfit-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit Black', 'OutfitBlack', 'Outfit-Black';
+  src: url('../public/ttf/outfit/static/outfit-black.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit Thin', 'OutfitThin', 'Outfit-Thin';
+  src: url('../public/ttf/outfit/static/outfit-thin.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit SemiBold', 'OutfitSemiBold', 'Outfit-SemiBold';
+  src: url('../public/ttf/outfit/static/outfit-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit ExtraLight', 'OutfitExtraLight', 'Outfit-ExtraLight';
+  src: url('../public/ttf/outfit/static/outfit-extralight.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit ExtraBold', 'OutfitExtraBold', 'Outfit-ExtraBold';
+  src: url('../public/ttf/outfit/static/outfit-extrabold.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit Medium', 'OutfitMedium', 'Outfit-Medium';
+  src: url('../public/ttf/outfit/static/outfit-medium.ttf');
+}
+
+@font-face {
+  font-family: 'Outfit Light', 'OutfitLight', 'Outfit-Light';
+  src: url('../public/ttf/outfit/static/outfit-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Archivo Black Regular', 'ArchivoBlackRegular', 'ArchivoBlack-Regular';
+  src: url('../public/ttf/archivo_black/archivoblack-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree Light', 'FigtreeLight', 'Figtree-Light';
+  src: url('../public/ttf/figtree/figtree-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree ExtraBold', 'FigtreeExtraBold', 'Figtree-ExtraBold';
+  src: url('../public/ttf/figtree/static/figtree-extrabold.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree Bold', 'FigtreeBold', 'Figtree-Bold';
+  src: url('../public/ttf/figtree/static/figtree-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Figtree SemiBold Italic', 'FigtreeSemiBoldItalic', 'Figtree-SemiBoldItalic';
+  src: url('../public/ttf/figtree/static/figtree-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree Light', 'FigtreeLight', 'Figtree-Light';
+  src: url('../public/ttf/figtree/static/figtree-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Figtree Medium Italic', 'FigtreeMediumItalic', 'Figtree-MediumItalic';
+  src: url('../public/ttf/figtree/static/figtree-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Figtree ExtraBold Italic', 'FigtreeExtraBoldItalic',
+    'Figtree-ExtraBoldItalic';
+  src: url('../public/ttf/figtree/static/figtree-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree Medium', 'FigtreeMedium', 'Figtree-Medium';
+  src: url('../public/ttf/figtree/static/figtree-medium.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree Regular', 'FigtreeRegular', 'Figtree-Regular';
+  src: url('../public/ttf/figtree/static/figtree-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Figtree Black Italic', 'FigtreeBlackItalic', 'Figtree-BlackItalic';
+  src: url('../public/ttf/figtree/static/figtree-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree Bold Italic', 'FigtreeBoldItalic', 'Figtree-BoldItalic';
+  src: url('../public/ttf/figtree/static/figtree-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree Italic', 'FigtreeItalic', 'Figtree-Italic';
+  src: url('../public/ttf/figtree/static/figtree-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree Black', 'FigtreeBlack', 'Figtree-Black';
+  src: url('../public/ttf/figtree/static/figtree-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Figtree Light Italic', 'FigtreeLightItalic', 'Figtree-LightItalic';
+  src: url('../public/ttf/figtree/static/figtree-lightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Figtree SemiBold', 'FigtreeSemiBold', 'Figtree-SemiBold';
+  src: url('../public/ttf/figtree/static/figtree-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Figtree Light Italic', 'FigtreeLightItalic', 'Figtree-LightItalic';
+  src: url('../public/ttf/figtree/figtree-italic-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Emoji Regular', 'NotoEmojiRegular', 'NotoEmoji-Regular';
+  src: url('../public/ttf/noto_emoji/notoemoji-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Emoji SemiBold', 'NotoEmojiSemiBold', 'NotoEmoji-SemiBold';
+  src: url('../public/ttf/noto_emoji/static/notoemoji-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Emoji Bold', 'NotoEmojiBold', 'NotoEmoji-Bold';
+  src: url('../public/ttf/noto_emoji/static/notoemoji-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Emoji Regular', 'NotoEmojiRegular', 'NotoEmoji-Regular';
+  src: url('../public/ttf/noto_emoji/static/notoemoji-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Emoji Light', 'NotoEmojiLight', 'NotoEmoji-Light';
+  src: url('../public/ttf/noto_emoji/static/notoemoji-light.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Emoji Medium', 'NotoEmojiMedium', 'NotoEmoji-Medium';
+  src: url('../public/ttf/noto_emoji/static/notoemoji-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Nunito Sans 12pt ExtraLight Italic', 'NunitoSans12ptExtraLightItalic',
+    'NunitoSans-12ptExtraLightItalic';
+  src: url('../public/ttf/nunito_sans/nunitosans-italic-variablefont_ytlc-opsz-wdth-wght.ttf');
+}
+
+@font-face {
+  font-family:
+    'Nunito Sans 12pt ExtraLight', 'NunitoSans12ptExtraLight',
+    'NunitoSans-12ptExtraLight';
+  src: url('../public/ttf/nunito_sans/nunitosans-variablefont_ytlc-opsz-wdth-wght.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Regular', 'JetBrainsMonoRegular', 'JetBrainsMono-Regular';
+  src: url('../public/ttf/jetbrains_mono/jetbrainsmono-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono Thin', 'JetBrainsMonoThin', 'JetBrainsMono-Thin';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-thin.ttf');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono Bold', 'JetBrainsMonoBold', 'JetBrainsMono-Bold';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Italic', 'JetBrainsMonoItalic', 'JetBrainsMono-Italic';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Light Italic', 'JetBrainsMonoLightItalic',
+    'JetBrainsMono-LightItalic';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Regular', 'JetBrainsMonoRegular', 'JetBrainsMono-Regular';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono ExtraLight Italic', 'JetBrainsMonoExtraLightItalic',
+    'JetBrainsMono-ExtraLightItalic';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono SemiBold Italic', 'JetBrainsMonoSemiBoldItalic',
+    'JetBrainsMono-SemiBoldItalic';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Light', 'JetBrainsMonoLight', 'JetBrainsMono-Light';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Medium Italic', 'JetBrainsMonoMediumItalic',
+    'JetBrainsMono-MediumItalic';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono ExtraBold', 'JetBrainsMonoExtraBold',
+    'JetBrainsMono-ExtraBold';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono SemiBold', 'JetBrainsMonoSemiBold', 'JetBrainsMono-SemiBold';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono ExtraBold Italic', 'JetBrainsMonoExtraBoldItalic',
+    'JetBrainsMono-ExtraBoldItalic';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Thin Italic', 'JetBrainsMonoThinItalic',
+    'JetBrainsMono-ThinItalic';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono ExtraLight', 'JetBrainsMonoExtraLight',
+    'JetBrainsMono-ExtraLight';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Medium', 'JetBrainsMonoMedium', 'JetBrainsMono-Medium';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Bold Italic', 'JetBrainsMonoBoldItalic',
+    'JetBrainsMono-BoldItalic';
+  src: url('../public/ttf/jetbrains_mono/static/jetbrainsmono-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'JetBrains Mono Italic', 'JetBrainsMonoItalic', 'JetBrainsMono-Italic';
+  src: url('../public/ttf/jetbrains_mono/jetbrainsmono-italic-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Lato Italic', 'LatoItalic', 'Lato-Italic';
+  src: url('../public/ttf/lato/lato-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Lato-LightItalic', 'LatoLightItalic', 'Lato-LightItalic';
+  src: url('../public/ttf/lato/lato-lightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Lato-Hairline', 'LatoHairline', 'Lato-Hairline';
+  src: url('../public/ttf/lato/lato-thin.ttf');
+}
+
+@font-face {
+  font-family: 'Lato Bold', 'LatoBold', 'Lato-Bold';
+  src: url('../public/ttf/lato/lato-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Lato Black', 'LatoBlack', 'Lato-Black';
+  src: url('../public/ttf/lato/lato-black.ttf');
+}
+
+@font-face {
+  font-family: 'Lato Regular', 'LatoRegular', 'Lato-Regular';
+  src: url('../public/ttf/lato/lato-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Lato Black Italic', 'LatoBlackItalic', 'Lato-BlackItalic';
+  src: url('../public/ttf/lato/lato-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Lato Bold Italic', 'LatoBoldItalic', 'Lato-BoldItalic';
+  src: url('../public/ttf/lato/lato-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Lato-Light', 'LatoLight', 'Lato-Light';
+  src: url('../public/ttf/lato/lato-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Lato-HairlineItalic', 'LatoHairlineItalic', 'Lato-HairlineItalic';
+  src: url('../public/ttf/lato/lato-thinitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Thin Italic', 'SairaThinItalic', 'Saira-ThinItalic';
+  src: url('../public/ttf/saira/saira-italic-variablefont_wdth-wght.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Thin', 'SairaThin', 'Saira-Thin';
+  src: url('../public/ttf/saira/saira-variablefont_wdth-wght.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Black', 'SairaExtraCondensedBlack',
+    'SairaExtraCondensed-Black';
+  src: url('../public/ttf/saira/static/saira_extracondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed SemiBold Italic', 'SairaUltraCondensedSemiBoldItalic',
+    'SairaUltraCondensed-SemiBoldItalic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Medium', 'SairaMedium', 'Saira-Medium';
+  src: url('../public/ttf/saira/static/saira-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Medium', 'SairaExtraCondensedMedium',
+    'SairaExtraCondensed-Medium';
+  src: url('../public/ttf/saira/static/saira_extracondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Italic', 'SairaSemiCondensedItalic',
+    'SairaSemiCondensed-Italic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Regular', 'SairaSemiCondensedRegular',
+    'SairaSemiCondensed-Regular';
+  src: url('../public/ttf/saira/static/saira_semicondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Light Italic', 'SairaUltraCondensedLightItalic',
+    'SairaUltraCondensed-LightItalic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded ExtraBold Italic', 'SairaSemiExpandedExtraBoldItalic',
+    'SairaSemiExpanded-ExtraBoldItalic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed ExtraBold Italic', 'SairaCondensedExtraBoldItalic',
+    'SairaCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/saira/static/saira_condensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed ExtraBold', 'SairaUltraCondensedExtraBold',
+    'SairaUltraCondensed-ExtraBold';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Black', 'SairaCondensedBlack', 'SairaCondensed-Black';
+  src: url('../public/ttf/saira/static/saira_condensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Medium', 'SairaUltraCondensedMedium',
+    'SairaUltraCondensed-Medium';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed ExtraBold', 'SairaExtraCondensedExtraBold',
+    'SairaExtraCondensed-ExtraBold';
+  src: url('../public/ttf/saira/static/saira_extracondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Medium', 'SairaSemiExpandedMedium',
+    'SairaSemiExpanded-Medium';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed ExtraLight Italic', 'SairaCondensedExtraLightItalic',
+    'SairaCondensed-ExtraLightItalic';
+  src: url('../public/ttf/saira/static/saira_condensed-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Italic', 'SairaExpandedItalic', 'SairaExpanded-Italic';
+  src: url('../public/ttf/saira/static/saira_expanded-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Black Italic', 'SairaSemiCondensedBlackItalic',
+    'SairaSemiCondensed-BlackItalic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed ExtraLight', 'SairaCondensedExtraLight',
+    'SairaCondensed-ExtraLight';
+  src: url('../public/ttf/saira/static/saira_condensed-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Light', 'SairaSemiCondensedLight',
+    'SairaSemiCondensed-Light';
+  src: url('../public/ttf/saira/static/saira_semicondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed ExtraLight', 'SairaSemiCondensedExtraLight',
+    'SairaSemiCondensed-ExtraLight';
+  src: url('../public/ttf/saira/static/saira_semicondensed-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Thin Italic', 'SairaSemiCondensedThinItalic',
+    'SairaSemiCondensed-ThinItalic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed ExtraBold', 'SairaCondensedExtraBold',
+    'SairaCondensed-ExtraBold';
+  src: url('../public/ttf/saira/static/saira_condensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded SemiBold Italic', 'SairaExpandedSemiBoldItalic',
+    'SairaExpanded-SemiBoldItalic';
+  src: url('../public/ttf/saira/static/saira_expanded-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Thin Italic', 'SairaCondensedThinItalic',
+    'SairaCondensed-ThinItalic';
+  src: url('../public/ttf/saira/static/saira_condensed-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed ExtraBold', 'SairaSemiCondensedExtraBold',
+    'SairaSemiCondensed-ExtraBold';
+  src: url('../public/ttf/saira/static/saira_semicondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Light', 'SairaExpandedLight', 'SairaExpanded-Light';
+  src: url('../public/ttf/saira/static/saira_expanded-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Bold Italic', 'SairaSemiCondensedBoldItalic',
+    'SairaSemiCondensed-BoldItalic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed ExtraBold Italic',
+    'SairaExtraCondensedExtraBoldItalic', 'SairaExtraCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Bold Italic', 'SairaCondensedBoldItalic',
+    'SairaCondensed-BoldItalic';
+  src: url('../public/ttf/saira/static/saira_condensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded SemiBold', 'SairaSemiExpandedSemiBold',
+    'SairaSemiExpanded-SemiBold';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Black', 'SairaSemiExpandedBlack',
+    'SairaSemiExpanded-Black';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Regular', 'SairaSemiExpandedRegular',
+    'SairaSemiExpanded-Regular';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Black Italic', 'SairaCondensedBlackItalic',
+    'SairaCondensed-BlackItalic';
+  src: url('../public/ttf/saira/static/saira_condensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Light Italic', 'SairaSemiExpandedLightItalic',
+    'SairaSemiExpanded-LightItalic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed ExtraLight Italic',
+    'SairaExtraCondensedExtraLightItalic',
+    'SairaExtraCondensed-ExtraLightItalic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Light Italic', 'SairaExpandedLightItalic',
+    'SairaExpanded-LightItalic';
+  src: url('../public/ttf/saira/static/saira_expanded-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Light Italic', 'SairaExtraCondensedLightItalic',
+    'SairaExtraCondensed-LightItalic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Bold', 'SairaUltraCondensedBold',
+    'SairaUltraCondensed-Bold';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Bold Italic', 'SairaExtraCondensedBoldItalic',
+    'SairaExtraCondensed-BoldItalic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Expanded Thin', 'SairaExpandedThin', 'SairaExpanded-Thin';
+  src: url('../public/ttf/saira/static/saira_expanded-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded ExtraLight Italic', 'SairaExpandedExtraLightItalic',
+    'SairaExpanded-ExtraLightItalic';
+  src: url('../public/ttf/saira/static/saira_expanded-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Thin Italic', 'SairaUltraCondensedThinItalic',
+    'SairaUltraCondensed-ThinItalic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-thinitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Medium Italic', 'SairaMediumItalic', 'Saira-MediumItalic';
+  src: url('../public/ttf/saira/static/saira-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Thin', 'SairaSemiCondensedThin',
+    'SairaSemiCondensed-Thin';
+  src: url('../public/ttf/saira/static/saira_semicondensed-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Light Italic', 'SairaSemiCondensedLightItalic',
+    'SairaSemiCondensed-LightItalic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Regular', 'SairaExpandedRegular', 'SairaExpanded-Regular';
+  src: url('../public/ttf/saira/static/saira_expanded-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed ExtraLight', 'SairaUltraCondensedExtraLight',
+    'SairaUltraCondensed-ExtraLight';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Medium Italic', 'SairaUltraCondensedMediumItalic',
+    'SairaUltraCondensed-MediumItalic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Regular', 'SairaExtraCondensedRegular',
+    'SairaExtraCondensed-Regular';
+  src: url('../public/ttf/saira/static/saira_extracondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraBold Italic', 'SairaExtraBoldItalic', 'Saira-ExtraBoldItalic';
+  src: url('../public/ttf/saira/static/saira-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed ExtraLight', 'SairaExtraCondensedExtraLight',
+    'SairaExtraCondensed-ExtraLight';
+  src: url('../public/ttf/saira/static/saira_extracondensed-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Black', 'SairaUltraCondensedBlack',
+    'SairaUltraCondensed-Black';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Bold Italic', 'SairaUltraCondensedBoldItalic',
+    'SairaUltraCondensed-BoldItalic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Thin Italic', 'SairaExtraCondensedThinItalic',
+    'SairaExtraCondensed-ThinItalic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Black Italic', 'SairaExtraCondensedBlackItalic',
+    'SairaExtraCondensed-BlackItalic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Black Italic', 'SairaExpandedBlackItalic',
+    'SairaExpanded-BlackItalic';
+  src: url('../public/ttf/saira/static/saira_expanded-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Light', 'SairaLight', 'Saira-Light';
+  src: url('../public/ttf/saira/static/saira-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed ExtraLight Italic',
+    'SairaSemiCondensedExtraLightItalic', 'SairaSemiCondensed-ExtraLightItalic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Black Italic', 'SairaSemiExpandedBlackItalic',
+    'SairaSemiExpanded-BlackItalic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Light Italic', 'SairaCondensedLightItalic',
+    'SairaCondensed-LightItalic';
+  src: url('../public/ttf/saira/static/saira_condensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiBold Italic', 'SairaSemiBoldItalic', 'Saira-SemiBoldItalic';
+  src: url('../public/ttf/saira/static/saira-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Black Italic', 'SairaUltraCondensedBlackItalic',
+    'SairaUltraCondensed-BlackItalic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Regular', 'SairaRegular', 'Saira-Regular';
+  src: url('../public/ttf/saira/static/saira-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed SemiBold', 'SairaCondensedSemiBold',
+    'SairaCondensed-SemiBold';
+  src: url('../public/ttf/saira/static/saira_condensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded SemiBold Italic', 'SairaSemiExpandedSemiBoldItalic',
+    'SairaSemiExpanded-SemiBoldItalic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed SemiBold', 'SairaSemiCondensedSemiBold',
+    'SairaSemiCondensed-SemiBold';
+  src: url('../public/ttf/saira/static/saira_semicondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded ExtraBold Italic', 'SairaExpandedExtraBoldItalic',
+    'SairaExpanded-ExtraBoldItalic';
+  src: url('../public/ttf/saira/static/saira_expanded-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed SemiBold', 'SairaUltraCondensedSemiBold',
+    'SairaUltraCondensed-SemiBold';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Italic', 'SairaCondensedItalic', 'SairaCondensed-Italic';
+  src: url('../public/ttf/saira/static/saira_condensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Bold', 'SairaSemiCondensedBold',
+    'SairaSemiCondensed-Bold';
+  src: url('../public/ttf/saira/static/saira_semicondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed ExtraLight Italic',
+    'SairaUltraCondensedExtraLightItalic',
+    'SairaUltraCondensed-ExtraLightItalic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Expanded Bold', 'SairaExpandedBold', 'SairaExpanded-Bold';
+  src: url('../public/ttf/saira/static/saira_expanded-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Thin', 'SairaUltraCondensedThin',
+    'SairaUltraCondensed-Thin';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed ExtraBold Italic', 'SairaSemiCondensedExtraBoldItalic',
+    'SairaSemiCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Black Italic', 'SairaBlackItalic', 'Saira-BlackItalic';
+  src: url('../public/ttf/saira/static/saira-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira ExtraLight', 'SairaExtraLight', 'Saira-ExtraLight';
+  src: url('../public/ttf/saira/static/saira-extralight.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Thin Italic', 'SairaThinItalic', 'Saira-ThinItalic';
+  src: url('../public/ttf/saira/static/saira-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Medium Italic', 'SairaSemiExpandedMediumItalic',
+    'SairaSemiExpanded-MediumItalic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Medium Italic', 'SairaSemiCondensedMediumItalic',
+    'SairaSemiCondensed-MediumItalic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Bold Italic', 'SairaBoldItalic', 'Saira-BoldItalic';
+  src: url('../public/ttf/saira/static/saira-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Medium Italic', 'SairaExpandedMediumItalic',
+    'SairaExpanded-MediumItalic';
+  src: url('../public/ttf/saira/static/saira_expanded-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed SemiBold Italic', 'SairaCondensedSemiBoldItalic',
+    'SairaCondensed-SemiBoldItalic';
+  src: url('../public/ttf/saira/static/saira_condensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Bold', 'SairaCondensedBold', 'SairaCondensed-Bold';
+  src: url('../public/ttf/saira/static/saira_condensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Thin', 'SairaCondensedThin', 'SairaCondensed-Thin';
+  src: url('../public/ttf/saira/static/saira_condensed-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Medium', 'SairaCondensedMedium', 'SairaCondensed-Medium';
+  src: url('../public/ttf/saira/static/saira_condensed-medium.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Black', 'SairaBlack', 'Saira-Black';
+  src: url('../public/ttf/saira/static/saira-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraLight Italic', 'SairaExtraLightItalic', 'Saira-ExtraLightItalic';
+  src: url('../public/ttf/saira/static/saira-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Light', 'SairaUltraCondensedLight',
+    'SairaUltraCondensed-Light';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Italic', 'SairaUltraCondensedItalic',
+    'SairaUltraCondensed-Italic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Italic', 'SairaSemiExpandedItalic',
+    'SairaSemiExpanded-Italic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Thin Italic', 'SairaSemiExpandedThinItalic',
+    'SairaSemiExpanded-ThinItalic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded SemiBold', 'SairaExpandedSemiBold', 'SairaExpanded-SemiBold';
+  src: url('../public/ttf/saira/static/saira_expanded-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed ExtraBold Italic',
+    'SairaUltraCondensedExtraBoldItalic', 'SairaUltraCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Thin Italic', 'SairaExpandedThinItalic',
+    'SairaExpanded-ThinItalic';
+  src: url('../public/ttf/saira/static/saira_expanded-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed SemiBold Italic', 'SairaExtraCondensedSemiBoldItalic',
+    'SairaExtraCondensed-SemiBoldItalic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded ExtraLight', 'SairaExpandedExtraLight',
+    'SairaExpanded-ExtraLight';
+  src: url('../public/ttf/saira/static/saira_expanded-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Medium', 'SairaExpandedMedium', 'SairaExpanded-Medium';
+  src: url('../public/ttf/saira/static/saira_expanded-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Black', 'SairaSemiCondensedBlack',
+    'SairaSemiCondensed-Black';
+  src: url('../public/ttf/saira/static/saira_semicondensed-black.ttf');
+}
+
+@font-face {
+  font-family: 'Saira SemiBold', 'SairaSemiBold', 'Saira-SemiBold';
+  src: url('../public/ttf/saira/static/saira-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Thin', 'SairaExtraCondensedThin',
+    'SairaExtraCondensed-Thin';
+  src: url('../public/ttf/saira/static/saira_extracondensed-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded ExtraLight', 'SairaSemiExpandedExtraLight',
+    'SairaSemiExpanded-ExtraLight';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Light', 'SairaSemiExpandedLight',
+    'SairaSemiExpanded-Light';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-light.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Italic', 'SairaItalic', 'Saira-Italic';
+  src: url('../public/ttf/saira/static/saira-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Italic', 'SairaExtraCondensedItalic',
+    'SairaExtraCondensed-Italic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded ExtraLight Italic', 'SairaSemiExpandedExtraLightItalic',
+    'SairaSemiExpanded-ExtraLightItalic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Black', 'SairaExpandedBlack', 'SairaExpanded-Black';
+  src: url('../public/ttf/saira/static/saira_expanded-black.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Thin', 'SairaThin', 'Saira-Thin';
+  src: url('../public/ttf/saira/static/saira-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Bold Italic', 'SairaSemiExpandedBoldItalic',
+    'SairaSemiExpanded-BoldItalic';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed Medium', 'SairaSemiCondensedMedium',
+    'SairaSemiCondensed-Medium';
+  src: url('../public/ttf/saira/static/saira_semicondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded Bold Italic', 'SairaExpandedBoldItalic',
+    'SairaExpanded-BoldItalic';
+  src: url('../public/ttf/saira/static/saira_expanded-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Bold', 'SairaSemiExpandedBold', 'SairaSemiExpanded-Bold';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded Thin', 'SairaSemiExpandedThin', 'SairaSemiExpanded-Thin';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-thin.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Light Italic', 'SairaLightItalic', 'Saira-LightItalic';
+  src: url('../public/ttf/saira/static/saira-lightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Saira Bold', 'SairaBold', 'Saira-Bold';
+  src: url('../public/ttf/saira/static/saira-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Light', 'SairaExtraCondensedLight',
+    'SairaExtraCondensed-Light';
+  src: url('../public/ttf/saira/static/saira_extracondensed-light.ttf');
+}
+
+@font-face {
+  font-family: 'Saira ExtraBold', 'SairaExtraBold', 'Saira-ExtraBold';
+  src: url('../public/ttf/saira/static/saira-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Expanded ExtraBold', 'SairaExpandedExtraBold',
+    'SairaExpanded-ExtraBold';
+  src: url('../public/ttf/saira/static/saira_expanded-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiCondensed SemiBold Italic', 'SairaSemiCondensedSemiBoldItalic',
+    'SairaSemiCondensed-SemiBoldItalic';
+  src: url('../public/ttf/saira/static/saira_semicondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Bold', 'SairaExtraCondensedBold',
+    'SairaExtraCondensed-Bold';
+  src: url('../public/ttf/saira/static/saira_extracondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira SemiExpanded ExtraBold', 'SairaSemiExpandedExtraBold',
+    'SairaSemiExpanded-ExtraBold';
+  src: url('../public/ttf/saira/static/saira_semiexpanded-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Regular', 'SairaCondensedRegular', 'SairaCondensed-Regular';
+  src: url('../public/ttf/saira/static/saira_condensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed SemiBold', 'SairaExtraCondensedSemiBold',
+    'SairaExtraCondensed-SemiBold';
+  src: url('../public/ttf/saira/static/saira_extracondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira UltraCondensed Regular', 'SairaUltraCondensedRegular',
+    'SairaUltraCondensed-Regular';
+  src: url('../public/ttf/saira/static/saira_ultracondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira ExtraCondensed Medium Italic', 'SairaExtraCondensedMediumItalic',
+    'SairaExtraCondensed-MediumItalic';
+  src: url('../public/ttf/saira/static/saira_extracondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Medium Italic', 'SairaCondensedMediumItalic',
+    'SairaCondensed-MediumItalic';
+  src: url('../public/ttf/saira/static/saira_condensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Saira Condensed Light', 'SairaCondensedLight', 'SairaCondensed-Light';
+  src: url('../public/ttf/saira/static/saira_condensed-light.ttf');
+}
+
+@font-face {
+  font-family: 'Merriweather Light', 'MerriweatherLight', 'Merriweather-Light';
+  src: url('../public/ttf/merriweather/merriweather-variablefont_opsz-wdth-wght.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Bold Italic', 'Merriweather36ptBoldItalic',
+    'Merriweather36pt-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed SemiBold',
+    'Merriweather48ptSemiCondensedSemiBold',
+    'Merriweather48ptSemiCondensed-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Italic',
+    'Merriweather36ptSemiCondensedItalic',
+    'Merriweather36ptSemiCondensed-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt ExtraBold Italic', 'Merriweather48ptExtraBoldItalic',
+    'Merriweather48pt-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Black',
+    'Merriweather96ptSemiCondensedBlack', 'Merriweather96ptSemiCondensed-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Bold', 'Merriweather96ptSemiCondensedBold',
+    'Merriweather96ptSemiCondensed-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Medium', 'Merriweather96ptMedium',
+    'Merriweather96pt-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Black Italic',
+    'Merriweather24ptSemiCondensedBlackItalic',
+    'Merriweather24ptSemiCondensed-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Bold Italic',
+    'Merriweather24ptSemiCondensedBoldItalic',
+    'Merriweather24ptSemiCondensed-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Black Italic',
+    'Merriweather36ptSemiCondensedBlackItalic',
+    'Merriweather36ptSemiCondensed-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt ExtraBold', 'Merriweather36ptExtraBold',
+    'Merriweather36pt-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Regular', 'Merriweather24ptRegular',
+    'Merriweather24pt-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Medium Italic',
+    'Merriweather24ptSemiCondensedMediumItalic',
+    'Merriweather24ptSemiCondensed-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Black Italic', 'Merriweather96ptBlackItalic',
+    'Merriweather96pt-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Bold',
+    'Merriweather120ptSemiCondensedBold', 'Merriweather120ptSemiCondensed-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed SemiBold',
+    'Merriweather36ptSemiCondensedSemiBold',
+    'Merriweather36ptSemiCondensed-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt ExtraBold Italic', 'Merriweather24ptExtraBoldItalic',
+    'Merriweather24pt-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Medium Italic',
+    'Merriweather96ptSemiCondensedMediumItalic',
+    'Merriweather96ptSemiCondensed-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Regular',
+    'Merriweather48ptSemiCondensedRegular',
+    'Merriweather48ptSemiCondensed-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Italic',
+    'Merriweather96ptSemiCondensedItalic',
+    'Merriweather96ptSemiCondensed-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt ExtraBold Italic', 'Merriweather120ptExtraBoldItalic',
+    'Merriweather120pt-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Black Italic', 'Merriweather24ptBlackItalic',
+    'Merriweather24pt-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiBold', 'Merriweather36ptSemiBold',
+    'Merriweather36pt-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed SemiBold Italic',
+    'Merriweather96ptSemiCondensedSemiBoldItalic',
+    'Merriweather96ptSemiCondensed-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Bold', 'Merriweather96ptBold', 'Merriweather96pt-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Black Italic',
+    'Merriweather48ptSemiCondensedBlackItalic',
+    'Merriweather48ptSemiCondensed-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Light',
+    'Merriweather120ptSemiCondensedLight',
+    'Merriweather120ptSemiCondensed-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Bold Italic', 'Merriweather48ptBoldItalic',
+    'Merriweather48pt-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Italic', 'Merriweather48ptItalic',
+    'Merriweather48pt-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiBold', 'Merriweather48ptSemiBold',
+    'Merriweather48pt-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiBold', 'Merriweather24ptSemiBold',
+    'Merriweather24pt-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiBold Italic', 'Merriweather120ptSemiBoldItalic',
+    'Merriweather120pt-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Black', 'Merriweather120ptBlack',
+    'Merriweather120pt-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Italic', 'Merriweather120ptItalic',
+    'Merriweather120pt-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Light', 'Merriweather96ptLight', 'Merriweather96pt-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt ExtraBold', 'Merriweather96ptExtraBold',
+    'Merriweather96pt-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Bold', 'Merriweather36ptBold', 'Merriweather36pt-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Light', 'Merriweather36ptLight', 'Merriweather36pt-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed ExtraBold Italic',
+    'Merriweather24ptSemiCondensedExtraBoldItalic',
+    'Merriweather24ptSemiCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Bold', 'Merriweather36ptSemiCondensedBold',
+    'Merriweather36ptSemiCondensed-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Black', 'Merriweather24ptBlack', 'Merriweather24pt-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Medium',
+    'Merriweather24ptSemiCondensedMedium',
+    'Merriweather24ptSemiCondensed-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiBold Italic', 'Merriweather96ptSemiBoldItalic',
+    'Merriweather96pt-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Black', 'Merriweather48ptBlack', 'Merriweather48pt-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Bold', 'Merriweather48ptBold', 'Merriweather48pt-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiBold Italic', 'Merriweather24ptSemiBoldItalic',
+    'Merriweather24pt-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Light Italic', 'Merriweather24ptLightItalic',
+    'Merriweather24pt-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Light',
+    'Merriweather48ptSemiCondensedLight', 'Merriweather48ptSemiCondensed-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Bold Italic',
+    'Merriweather36ptSemiCondensedBoldItalic',
+    'Merriweather36ptSemiCondensed-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed SemiBold Italic',
+    'Merriweather36ptSemiCondensedSemiBoldItalic',
+    'Merriweather36ptSemiCondensed-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed ExtraBold Italic',
+    'Merriweather48ptSemiCondensedExtraBoldItalic',
+    'Merriweather48ptSemiCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Light Italic',
+    'Merriweather48ptSemiCondensedLightItalic',
+    'Merriweather48ptSemiCondensed-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Black',
+    'Merriweather36ptSemiCondensedBlack', 'Merriweather36ptSemiCondensed-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Medium',
+    'Merriweather120ptSemiCondensedMedium',
+    'Merriweather120ptSemiCondensed-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed SemiBold Italic',
+    'Merriweather24ptSemiCondensedSemiBoldItalic',
+    'Merriweather24ptSemiCondensed-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Medium Italic',
+    'Merriweather120ptSemiCondensedMediumItalic',
+    'Merriweather120ptSemiCondensed-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed ExtraBold',
+    'Merriweather24ptSemiCondensedExtraBold',
+    'Merriweather24ptSemiCondensed-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Bold', 'Merriweather24ptSemiCondensedBold',
+    'Merriweather24ptSemiCondensed-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Medium', 'Merriweather24ptMedium',
+    'Merriweather24pt-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed SemiBold Italic',
+    'Merriweather120ptSemiCondensedSemiBoldItalic',
+    'Merriweather120ptSemiCondensed-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed SemiBold Italic',
+    'Merriweather48ptSemiCondensedSemiBoldItalic',
+    'Merriweather48ptSemiCondensed-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Medium', 'Merriweather36ptMedium',
+    'Merriweather36pt-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Light Italic',
+    'Merriweather24ptSemiCondensedLightItalic',
+    'Merriweather24ptSemiCondensed-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt ExtraBold Italic', 'Merriweather96ptExtraBoldItalic',
+    'Merriweather96pt-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Black',
+    'Merriweather24ptSemiCondensedBlack', 'Merriweather24ptSemiCondensed-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Italic',
+    'Merriweather48ptSemiCondensedItalic',
+    'Merriweather48ptSemiCondensed-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Medium Italic', 'Merriweather24ptMediumItalic',
+    'Merriweather24pt-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt ExtraBold Italic', 'Merriweather36ptExtraBoldItalic',
+    'Merriweather36pt-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiBold Italic', 'Merriweather36ptSemiBoldItalic',
+    'Merriweather36pt-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Bold Italic',
+    'Merriweather48ptSemiCondensedBoldItalic',
+    'Merriweather48ptSemiCondensed-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Light Italic', 'Merriweather96ptLightItalic',
+    'Merriweather96pt-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Regular',
+    'Merriweather96ptSemiCondensedRegular',
+    'Merriweather96ptSemiCondensed-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Light Italic',
+    'Merriweather36ptSemiCondensedLightItalic',
+    'Merriweather36ptSemiCondensed-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Black Italic', 'Merriweather36ptBlackItalic',
+    'Merriweather36pt-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Regular',
+    'Merriweather24ptSemiCondensedRegular',
+    'Merriweather24ptSemiCondensed-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Regular', 'Merriweather96ptRegular',
+    'Merriweather96pt-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt ExtraBold', 'Merriweather48ptExtraBold',
+    'Merriweather48pt-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Italic',
+    'Merriweather120ptSemiCondensedItalic',
+    'Merriweather120ptSemiCondensed-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Bold', 'Merriweather120ptBold', 'Merriweather120pt-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Medium Italic',
+    'Merriweather36ptSemiCondensedMediumItalic',
+    'Merriweather36ptSemiCondensed-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Light Italic',
+    'Merriweather96ptSemiCondensedLightItalic',
+    'Merriweather96ptSemiCondensed-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Italic',
+    'Merriweather24ptSemiCondensedItalic',
+    'Merriweather24ptSemiCondensed-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Bold Italic', 'Merriweather96ptBoldItalic',
+    'Merriweather96pt-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed Light',
+    'Merriweather24ptSemiCondensedLight', 'Merriweather24ptSemiCondensed-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Regular', 'Merriweather48ptRegular',
+    'Merriweather48pt-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt ExtraBold', 'Merriweather24ptExtraBold',
+    'Merriweather24pt-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Medium',
+    'Merriweather48ptSemiCondensedMedium',
+    'Merriweather48ptSemiCondensed-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Bold Italic',
+    'Merriweather120ptSemiCondensedBoldItalic',
+    'Merriweather120ptSemiCondensed-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Light', 'Merriweather48ptLight', 'Merriweather48pt-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt SemiCondensed SemiBold',
+    'Merriweather24ptSemiCondensedSemiBold',
+    'Merriweather24ptSemiCondensed-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt_semicondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Medium Italic', 'Merriweather48ptMediumItalic',
+    'Merriweather48pt-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed ExtraBold',
+    'Merriweather120ptSemiCondensedExtraBold',
+    'Merriweather120ptSemiCondensed-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Black',
+    'Merriweather48ptSemiCondensedBlack', 'Merriweather48ptSemiCondensed-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed ExtraBold',
+    'Merriweather48ptSemiCondensedExtraBold',
+    'Merriweather48ptSemiCondensed-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Black', 'Merriweather36ptBlack', 'Merriweather36pt-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed SemiBold',
+    'Merriweather96ptSemiCondensedSemiBold',
+    'Merriweather96ptSemiCondensed-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Light Italic',
+    'Merriweather120ptSemiCondensedLightItalic',
+    'Merriweather120ptSemiCondensed-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Light', 'Merriweather24ptLight', 'Merriweather24pt-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Medium Italic', 'Merriweather36ptMediumItalic',
+    'Merriweather36pt-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Medium Italic', 'Merriweather120ptMediumItalic',
+    'Merriweather120pt-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed ExtraBold',
+    'Merriweather36ptSemiCondensedExtraBold',
+    'Merriweather36ptSemiCondensed-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed ExtraBold',
+    'Merriweather96ptSemiCondensedExtraBold',
+    'Merriweather96ptSemiCondensed-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Bold', 'Merriweather24ptBold', 'Merriweather24pt-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Bold Italic', 'Merriweather120ptBoldItalic',
+    'Merriweather120pt-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed ExtraBold Italic',
+    'Merriweather96ptSemiCondensedExtraBoldItalic',
+    'Merriweather96ptSemiCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Italic', 'Merriweather24ptItalic',
+    'Merriweather24pt-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Light Italic', 'Merriweather120ptLightItalic',
+    'Merriweather120pt-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Black Italic', 'Merriweather48ptBlackItalic',
+    'Merriweather48pt-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed ExtraBold Italic',
+    'Merriweather120ptSemiCondensedExtraBoldItalic',
+    'Merriweather120ptSemiCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Bold', 'Merriweather48ptSemiCondensedBold',
+    'Merriweather48ptSemiCondensed-Bold';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Italic', 'Merriweather36ptItalic',
+    'Merriweather36pt-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Light',
+    'Merriweather36ptSemiCondensedLight', 'Merriweather36ptSemiCondensed-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 24pt Bold Italic', 'Merriweather24ptBoldItalic',
+    'Merriweather24pt-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_24pt-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed ExtraBold Italic',
+    'Merriweather36ptSemiCondensedExtraBoldItalic',
+    'Merriweather36ptSemiCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiBold', 'Merriweather96ptSemiBold',
+    'Merriweather96pt-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Italic', 'Merriweather96ptItalic',
+    'Merriweather96pt-Italic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Bold Italic',
+    'Merriweather96ptSemiCondensedBoldItalic',
+    'Merriweather96ptSemiCondensed-BoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Regular',
+    'Merriweather36ptSemiCondensedRegular',
+    'Merriweather36ptSemiCondensed-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Black Italic',
+    'Merriweather120ptSemiCondensedBlackItalic',
+    'Merriweather120ptSemiCondensed-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiCondensed Medium Italic',
+    'Merriweather48ptSemiCondensedMediumItalic',
+    'Merriweather48ptSemiCondensed-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt_semicondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Light', 'Merriweather120ptLight',
+    'Merriweather120pt-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt SemiBold Italic', 'Merriweather48ptSemiBoldItalic',
+    'Merriweather48pt-SemiBoldItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Black Italic', 'Merriweather120ptBlackItalic',
+    'Merriweather120pt-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Black', 'Merriweather96ptBlack', 'Merriweather96pt-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed SemiBold',
+    'Merriweather120ptSemiCondensedSemiBold',
+    'Merriweather120ptSemiCondensed-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Black',
+    'Merriweather120ptSemiCondensedBlack',
+    'Merriweather120ptSemiCondensed-Black';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiCondensed Regular',
+    'Merriweather120ptSemiCondensedRegular',
+    'Merriweather120ptSemiCondensed-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt_semicondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt SemiCondensed Medium',
+    'Merriweather36ptSemiCondensedMedium',
+    'Merriweather36ptSemiCondensed-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt_semicondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Light Italic', 'Merriweather48ptLightItalic',
+    'Merriweather48pt-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt Medium Italic', 'Merriweather96ptMediumItalic',
+    'Merriweather96pt-MediumItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Regular', 'Merriweather120ptRegular',
+    'Merriweather120pt-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Light Italic', 'Merriweather36ptLightItalic',
+    'Merriweather36pt-LightItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Light',
+    'Merriweather96ptSemiCondensedLight', 'Merriweather96ptSemiCondensed-Light';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 48pt Medium', 'Merriweather48ptMedium',
+    'Merriweather48pt-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_48pt-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt ExtraBold', 'Merriweather120ptExtraBold',
+    'Merriweather120pt-ExtraBold';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt Medium', 'Merriweather120ptMedium',
+    'Merriweather120pt-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Medium',
+    'Merriweather96ptSemiCondensedMedium',
+    'Merriweather96ptSemiCondensed-Medium';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 96pt SemiCondensed Black Italic',
+    'Merriweather96ptSemiCondensedBlackItalic',
+    'Merriweather96ptSemiCondensed-BlackItalic';
+  src: url('../public/ttf/merriweather/static/merriweather_96pt_semicondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 120pt SemiBold', 'Merriweather120ptSemiBold',
+    'Merriweather120pt-SemiBold';
+  src: url('../public/ttf/merriweather/static/merriweather_120pt-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather 36pt Regular', 'Merriweather36ptRegular',
+    'Merriweather36pt-Regular';
+  src: url('../public/ttf/merriweather/static/merriweather_36pt-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Merriweather Light Italic', 'MerriweatherLightItalic',
+    'Merriweather-LightItalic';
+  src: url('../public/ttf/merriweather/merriweather-italic-variablefont_opsz-wdth-wght.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito ExtraLight', 'NunitoExtraLight', 'Nunito-ExtraLight';
+  src: url('../public/ttf/nunito/nunito-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Medium', 'NunitoMedium', 'Nunito-Medium';
+  src: url('../public/ttf/nunito/static/nunito-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Nunito ExtraBold Italic', 'NunitoExtraBoldItalic', 'Nunito-ExtraBoldItalic';
+  src: url('../public/ttf/nunito/static/nunito-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito ExtraBold', 'NunitoExtraBold', 'Nunito-ExtraBold';
+  src: url('../public/ttf/nunito/static/nunito-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Nunito ExtraLight Italic', 'NunitoExtraLightItalic',
+    'Nunito-ExtraLightItalic';
+  src: url('../public/ttf/nunito/static/nunito-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Light', 'NunitoLight', 'Nunito-Light';
+  src: url('../public/ttf/nunito/static/nunito-light.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Regular', 'NunitoRegular', 'Nunito-Regular';
+  src: url('../public/ttf/nunito/static/nunito-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito SemiBold', 'NunitoSemiBold', 'Nunito-SemiBold';
+  src: url('../public/ttf/nunito/static/nunito-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Bold', 'NunitoBold', 'Nunito-Bold';
+  src: url('../public/ttf/nunito/static/nunito-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Bold Italic', 'NunitoBoldItalic', 'Nunito-BoldItalic';
+  src: url('../public/ttf/nunito/static/nunito-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Black', 'NunitoBlack', 'Nunito-Black';
+  src: url('../public/ttf/nunito/static/nunito-black.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito ExtraLight', 'NunitoExtraLight', 'Nunito-ExtraLight';
+  src: url('../public/ttf/nunito/static/nunito-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Nunito SemiBold Italic', 'NunitoSemiBoldItalic', 'Nunito-SemiBoldItalic';
+  src: url('../public/ttf/nunito/static/nunito-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Black Italic', 'NunitoBlackItalic', 'Nunito-BlackItalic';
+  src: url('../public/ttf/nunito/static/nunito-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Italic', 'NunitoItalic', 'Nunito-Italic';
+  src: url('../public/ttf/nunito/static/nunito-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito Light Italic', 'NunitoLightItalic', 'Nunito-LightItalic';
+  src: url('../public/ttf/nunito/static/nunito-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Nunito Medium Italic', 'NunitoMediumItalic', 'Nunito-MediumItalic';
+  src: url('../public/ttf/nunito/static/nunito-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Nunito ExtraLight Italic', 'NunitoExtraLightItalic',
+    'Nunito-ExtraLightItalic';
+  src: url('../public/ttf/nunito/nunito-italic-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Thin Italic', 'PromptThinItalic', 'Prompt-ThinItalic';
+  src: url('../public/ttf/prompt/prompt-thinitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Black Italic', 'PromptBlackItalic', 'Prompt-BlackItalic';
+  src: url('../public/ttf/prompt/prompt-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt ExtraLight', 'PromptExtraLight', 'Prompt-ExtraLight';
+  src: url('../public/ttf/prompt/prompt-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Prompt Medium Italic', 'PromptMediumItalic', 'Prompt-MediumItalic';
+  src: url('../public/ttf/prompt/prompt-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Bold Italic', 'PromptBoldItalic', 'Prompt-BoldItalic';
+  src: url('../public/ttf/prompt/prompt-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Medium', 'PromptMedium', 'Prompt-Medium';
+  src: url('../public/ttf/prompt/prompt-medium.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Light', 'PromptLight', 'Prompt-Light';
+  src: url('../public/ttf/prompt/prompt-light.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt ExtraBold', 'PromptExtraBold', 'Prompt-ExtraBold';
+  src: url('../public/ttf/prompt/prompt-extrabold.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Thin', 'PromptThin', 'Prompt-Thin';
+  src: url('../public/ttf/prompt/prompt-thin.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Light Italic', 'PromptLightItalic', 'Prompt-LightItalic';
+  src: url('../public/ttf/prompt/prompt-lightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Bold', 'PromptBold', 'Prompt-Bold';
+  src: url('../public/ttf/prompt/prompt-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt SemiBold', 'PromptSemiBold', 'Prompt-SemiBold';
+  src: url('../public/ttf/prompt/prompt-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Regular', 'PromptRegular', 'Prompt-Regular';
+  src: url('../public/ttf/prompt/prompt-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Prompt ExtraLight Italic', 'PromptExtraLightItalic',
+    'Prompt-ExtraLightItalic';
+  src: url('../public/ttf/prompt/prompt-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Prompt SemiBold Italic', 'PromptSemiBoldItalic', 'Prompt-SemiBoldItalic';
+  src: url('../public/ttf/prompt/prompt-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Prompt ExtraBold Italic', 'PromptExtraBoldItalic', 'Prompt-ExtraBoldItalic';
+  src: url('../public/ttf/prompt/prompt-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Italic', 'PromptItalic', 'Prompt-Italic';
+  src: url('../public/ttf/prompt/prompt-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Prompt Black', 'PromptBlack', 'Prompt-Black';
+  src: url('../public/ttf/prompt/prompt-black.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Regular', 'NotoSansRegular', 'NotoSans-Regular';
+  src: url('../public/ttf/noto_sans/notosans-variablefont_wdth-wght.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Light Italic', 'NotoSansSemiCondensedLightItalic',
+    'NotoSansSemiCondensed-LightItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Bold Italic', 'NotoSansSemiCondensedBoldItalic',
+    'NotoSansSemiCondensed-BoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Bold Italic', 'NotoSansExtraCondensedBoldItalic',
+    'NotoSansExtraCondensed-BoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed SemiBold', 'NotoSansExtraCondensedSemiBold',
+    'NotoSansExtraCondensed-SemiBold';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed SemiBold Italic',
+    'NotoSansExtraCondensedSemiBoldItalic',
+    'NotoSansExtraCondensed-SemiBoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Regular', 'NotoSansRegular', 'NotoSans-Regular';
+  src: url('../public/ttf/noto_sans/static/notosans-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Medium', 'NotoSansSemiCondensedMedium',
+    'NotoSansSemiCondensed-Medium';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Black Italic',
+    'NotoSansExtraCondensedBlackItalic', 'NotoSansExtraCondensed-BlackItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed ExtraLight', 'NotoSansExtraCondensedExtraLight',
+    'NotoSansExtraCondensed-ExtraLight';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed ExtraLight', 'NotoSansSemiCondensedExtraLight',
+    'NotoSansSemiCondensed-ExtraLight';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Thin Italic', 'NotoSansSemiCondensedThinItalic',
+    'NotoSansSemiCondensed-ThinItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Bold', 'NotoSansExtraCondensedBold',
+    'NotoSansExtraCondensed-Bold';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Medium Italic', 'NotoSansCondensedMediumItalic',
+    'NotoSansCondensed-MediumItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Thin Italic', 'NotoSansExtraCondensedThinItalic',
+    'NotoSansExtraCondensed-ThinItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Italic', 'NotoSansCondensedItalic',
+    'NotoSansCondensed-Italic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed ExtraBold', 'NotoSansExtraCondensedExtraBold',
+    'NotoSansExtraCondensed-ExtraBold';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Black', 'NotoSansSemiCondensedBlack',
+    'NotoSansSemiCondensed-Black';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Thin', 'NotoSansExtraCondensedThin',
+    'NotoSansExtraCondensed-Thin';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed SemiBold Italic',
+    'NotoSansSemiCondensedSemiBoldItalic',
+    'NotoSansSemiCondensed-SemiBoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Medium', 'NotoSansMedium', 'NotoSans-Medium';
+  src: url('../public/ttf/noto_sans/static/notosans-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Regular', 'NotoSansCondensedRegular',
+    'NotoSansCondensed-Regular';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Light Italic', 'NotoSansCondensedLightItalic',
+    'NotoSansCondensed-LightItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Light', 'NotoSansExtraCondensedLight',
+    'NotoSansExtraCondensed-Light';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed ExtraBold Italic',
+    'NotoSansSemiCondensedExtraBoldItalic',
+    'NotoSansSemiCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed ExtraLight Italic',
+    'NotoSansCondensedExtraLightItalic', 'NotoSansCondensed-ExtraLightItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Medium Italic',
+    'NotoSansExtraCondensedMediumItalic', 'NotoSansExtraCondensed-MediumItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Black Italic', 'NotoSansCondensedBlackItalic',
+    'NotoSansCondensed-BlackItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Medium Italic', 'NotoSansMediumItalic', 'NotoSans-MediumItalic';
+  src: url('../public/ttf/noto_sans/static/notosans-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed ExtraBold Italic', 'NotoSansCondensedExtraBoldItalic',
+    'NotoSansCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Bold', 'NotoSansCondensedBold',
+    'NotoSansCondensed-Bold';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Black', 'NotoSansBlack', 'NotoSans-Black';
+  src: url('../public/ttf/noto_sans/static/notosans-black.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Bold', 'NotoSansBold', 'NotoSans-Bold';
+  src: url('../public/ttf/noto_sans/static/notosans-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Thin', 'NotoSansThin', 'NotoSans-Thin';
+  src: url('../public/ttf/noto_sans/static/notosans-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Regular', 'NotoSansSemiCondensedRegular',
+    'NotoSansSemiCondensed-Regular';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Thin', 'NotoSansCondensedThin',
+    'NotoSansCondensed-Thin';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Black Italic', 'NotoSansSemiCondensedBlackItalic',
+    'NotoSansSemiCondensed-BlackItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Medium', 'NotoSansExtraCondensedMedium',
+    'NotoSansExtraCondensed-Medium';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Light Italic',
+    'NotoSansExtraCondensedLightItalic', 'NotoSansExtraCondensed-LightItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Light', 'NotoSansCondensedLight',
+    'NotoSansCondensed-Light';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed ExtraLight Italic',
+    'NotoSansExtraCondensedExtraLightItalic',
+    'NotoSansExtraCondensed-ExtraLightItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed SemiBold', 'NotoSansSemiCondensedSemiBold',
+    'NotoSansSemiCondensed-SemiBold';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Black', 'NotoSansCondensedBlack',
+    'NotoSansCondensed-Black';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-black.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans SemiBold', 'NotoSansSemiBold', 'NotoSans-SemiBold';
+  src: url('../public/ttf/noto_sans/static/notosans-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed ExtraBold Italic',
+    'NotoSansExtraCondensedExtraBoldItalic',
+    'NotoSansExtraCondensed-ExtraBoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed SemiBold Italic', 'NotoSansCondensedSemiBoldItalic',
+    'NotoSansCondensed-SemiBoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiBold Italic', 'NotoSansSemiBoldItalic',
+    'NotoSans-SemiBoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Light Italic', 'NotoSansLightItalic', 'NotoSans-LightItalic';
+  src: url('../public/ttf/noto_sans/static/notosans-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Regular', 'NotoSansExtraCondensedRegular',
+    'NotoSansExtraCondensed-Regular';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Light', 'NotoSansLight', 'NotoSans-Light';
+  src: url('../public/ttf/noto_sans/static/notosans-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Italic', 'NotoSansExtraCondensedItalic',
+    'NotoSansExtraCondensed-Italic';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Bold Italic', 'NotoSansBoldItalic', 'NotoSans-BoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed SemiBold', 'NotoSansCondensedSemiBold',
+    'NotoSansCondensed-SemiBold';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed ExtraBold', 'NotoSansCondensedExtraBold',
+    'NotoSansCondensed-ExtraBold';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Medium', 'NotoSansCondensedMedium',
+    'NotoSansCondensed-Medium';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Black Italic', 'NotoSansBlackItalic', 'NotoSans-BlackItalic';
+  src: url('../public/ttf/noto_sans/static/notosans-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Light', 'NotoSansSemiCondensedLight',
+    'NotoSansSemiCondensed-Light';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-light.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraBold Italic', 'NotoSansExtraBoldItalic',
+    'NotoSans-ExtraBoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraCondensed Black', 'NotoSansExtraCondensedBlack',
+    'NotoSansExtraCondensed-Black';
+  src: url('../public/ttf/noto_sans/static/notosans_extracondensed-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Bold', 'NotoSansSemiCondensedBold',
+    'NotoSansSemiCondensed-Bold';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraLight', 'NotoSansExtraLight', 'NotoSans-ExtraLight';
+  src: url('../public/ttf/noto_sans/static/notosans-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed ExtraBold', 'NotoSansSemiCondensedExtraBold',
+    'NotoSansSemiCondensed-ExtraBold';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Thin Italic', 'NotoSansThinItalic', 'NotoSans-ThinItalic';
+  src: url('../public/ttf/noto_sans/static/notosans-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Italic', 'NotoSansSemiCondensedItalic',
+    'NotoSansSemiCondensed-Italic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Medium Italic',
+    'NotoSansSemiCondensedMediumItalic', 'NotoSansSemiCondensed-MediumItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans ExtraLight Italic', 'NotoSansExtraLightItalic',
+    'NotoSans-ExtraLightItalic';
+  src: url('../public/ttf/noto_sans/static/notosans-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Bold Italic', 'NotoSansCondensedBoldItalic',
+    'NotoSansCondensed-BoldItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed Thin', 'NotoSansSemiCondensedThin',
+    'NotoSansSemiCondensed-Thin';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans SemiCondensed ExtraLight Italic',
+    'NotoSansSemiCondensedExtraLightItalic',
+    'NotoSansSemiCondensed-ExtraLightItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_semicondensed-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed ExtraLight', 'NotoSansCondensedExtraLight',
+    'NotoSansCondensed-ExtraLight';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-extralight.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans ExtraBold', 'NotoSansExtraBold', 'NotoSans-ExtraBold';
+  src: url('../public/ttf/noto_sans/static/notosans-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Noto Sans Condensed Thin Italic', 'NotoSansCondensedThinItalic',
+    'NotoSansCondensed-ThinItalic';
+  src: url('../public/ttf/noto_sans/static/notosans_condensed-thinitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Italic', 'NotoSansItalic', 'NotoSans-Italic';
+  src: url('../public/ttf/noto_sans/static/notosans-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Noto Sans Italic', 'NotoSansItalic', 'NotoSans-Italic';
+  src: url('../public/ttf/noto_sans/notosans-italic-variablefont_wdth-wght.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit ExtraLight', 'KanitExtraLight', 'Kanit-ExtraLight';
+  src: url('../public/ttf/kanit/kanit-extralight.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Thin Italic', 'KanitThinItalic', 'Kanit-ThinItalic';
+  src: url('../public/ttf/kanit/kanit-thinitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Bold Italic', 'KanitBoldItalic', 'Kanit-BoldItalic';
+  src: url('../public/ttf/kanit/kanit-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit SemiBold', 'KanitSemiBold', 'Kanit-SemiBold';
+  src: url('../public/ttf/kanit/kanit-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Black', 'KanitBlack', 'Kanit-Black';
+  src: url('../public/ttf/kanit/kanit-black.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Regular', 'KanitRegular', 'Kanit-Regular';
+  src: url('../public/ttf/kanit/kanit-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Italic', 'KanitItalic', 'Kanit-Italic';
+  src: url('../public/ttf/kanit/kanit-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Medium Italic', 'KanitMediumItalic', 'Kanit-MediumItalic';
+  src: url('../public/ttf/kanit/kanit-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Thin', 'KanitThin', 'Kanit-Thin';
+  src: url('../public/ttf/kanit/kanit-thin.ttf');
+}
+
+@font-face {
+  font-family:
+    'Kanit ExtraBold Italic', 'KanitExtraBoldItalic', 'Kanit-ExtraBoldItalic';
+  src: url('../public/ttf/kanit/kanit-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit ExtraBold', 'KanitExtraBold', 'Kanit-ExtraBold';
+  src: url('../public/ttf/kanit/kanit-extrabold.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Bold', 'KanitBold', 'Kanit-Bold';
+  src: url('../public/ttf/kanit/kanit-bold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Kanit SemiBold Italic', 'KanitSemiBoldItalic', 'Kanit-SemiBoldItalic';
+  src: url('../public/ttf/kanit/kanit-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Black Italic', 'KanitBlackItalic', 'Kanit-BlackItalic';
+  src: url('../public/ttf/kanit/kanit-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Light', 'KanitLight', 'Kanit-Light';
+  src: url('../public/ttf/kanit/kanit-light.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Light Italic', 'KanitLightItalic', 'Kanit-LightItalic';
+  src: url('../public/ttf/kanit/kanit-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Kanit ExtraLight Italic', 'KanitExtraLightItalic', 'Kanit-ExtraLightItalic';
+  src: url('../public/ttf/kanit/kanit-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Kanit Medium', 'KanitMedium', 'Kanit-Medium';
+  src: url('../public/ttf/kanit/kanit-medium.ttf');
+}
+
+@font-face {
+  font-family: 'Lora Italic', 'LoraItalic', 'Lora-Italic';
+  src: url('../public/ttf/lora/lora-italic-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Lora Regular', 'LoraRegular', 'Lora-Regular';
+  src: url('../public/ttf/lora/lora-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Lora Italic', 'LoraItalic', 'Lora-Italic';
+  src: url('../public/ttf/lora/static/lora-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Lora Bold', 'LoraBold', 'Lora-Bold';
+  src: url('../public/ttf/lora/static/lora-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Lora SemiBold', 'LoraSemiBold', 'Lora-SemiBold';
+  src: url('../public/ttf/lora/static/lora-semibold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Lora SemiBold Italic', 'LoraSemiBoldItalic', 'Lora-SemiBoldItalic';
+  src: url('../public/ttf/lora/static/lora-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Lora Medium Italic', 'LoraMediumItalic', 'Lora-MediumItalic';
+  src: url('../public/ttf/lora/static/lora-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Lora Medium', 'LoraMedium', 'Lora-Medium';
+  src: url('../public/ttf/lora/static/lora-medium.ttf');
+}
+
+@font-face {
+  font-family: 'Lora Bold Italic', 'LoraBoldItalic', 'Lora-BoldItalic';
+  src: url('../public/ttf/lora/static/lora-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Lora Regular', 'LoraRegular', 'Lora-Regular';
+  src: url('../public/ttf/lora/static/lora-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Light Italic', 'MulishLightItalic', 'Mulish-LightItalic';
+  src: url('../public/ttf/mulish/static/mulish-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Mulish ExtraBold Italic', 'MulishExtraBoldItalic', 'Mulish-ExtraBoldItalic';
+  src: url('../public/ttf/mulish/static/mulish-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Italic', 'MulishItalic', 'Mulish-Italic';
+  src: url('../public/ttf/mulish/static/mulish-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Regular', 'MulishRegular', 'Mulish-Regular';
+  src: url('../public/ttf/mulish/static/mulish-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Black', 'MulishBlack', 'Mulish-Black';
+  src: url('../public/ttf/mulish/static/mulish-black.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Black Italic', 'MulishBlackItalic', 'Mulish-BlackItalic';
+  src: url('../public/ttf/mulish/static/mulish-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Mulish SemiBold Italic', 'MulishSemiBoldItalic', 'Mulish-SemiBoldItalic';
+  src: url('../public/ttf/mulish/static/mulish-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Mulish ExtraLight Italic', 'MulishExtraLightItalic',
+    'Mulish-ExtraLightItalic';
+  src: url('../public/ttf/mulish/static/mulish-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Bold', 'MulishBold', 'Mulish-Bold';
+  src: url('../public/ttf/mulish/static/mulish-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Light', 'MulishLight', 'Mulish-Light';
+  src: url('../public/ttf/mulish/static/mulish-light.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish ExtraBold', 'MulishExtraBold', 'Mulish-ExtraBold';
+  src: url('../public/ttf/mulish/static/mulish-extrabold.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish ExtraLight', 'MulishExtraLight', 'Mulish-ExtraLight';
+  src: url('../public/ttf/mulish/static/mulish-extralight.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Medium', 'MulishMedium', 'Mulish-Medium';
+  src: url('../public/ttf/mulish/static/mulish-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Mulish Medium Italic', 'MulishMediumItalic', 'Mulish-MediumItalic';
+  src: url('../public/ttf/mulish/static/mulish-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish SemiBold', 'MulishSemiBold', 'Mulish-SemiBold';
+  src: url('../public/ttf/mulish/static/mulish-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish Bold Italic', 'MulishBoldItalic', 'Mulish-BoldItalic';
+  src: url('../public/ttf/mulish/static/mulish-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Mulish ExtraLight Italic', 'MulishExtraLightItalic',
+    'Mulish-ExtraLightItalic';
+  src: url('../public/ttf/mulish/mulish-italic-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Mulish ExtraLight', 'MulishExtraLight', 'Mulish-ExtraLight';
+  src: url('../public/ttf/mulish/mulish-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins ExtraLight', 'PoppinsExtraLight', 'Poppins-ExtraLight';
+  src: url('../public/ttf/poppins/poppins-extralight.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Thin Italic', 'PoppinsThinItalic', 'Poppins-ThinItalic';
+  src: url('../public/ttf/poppins/poppins-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Poppins ExtraLight Italic', 'PoppinsExtraLightItalic',
+    'Poppins-ExtraLightItalic';
+  src: url('../public/ttf/poppins/poppins-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Bold Italic', 'PoppinsBoldItalic', 'Poppins-BoldItalic';
+  src: url('../public/ttf/poppins/poppins-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Light', 'PoppinsLight', 'Poppins-Light';
+  src: url('../public/ttf/poppins/poppins-light.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Medium', 'PoppinsMedium', 'Poppins-Medium';
+  src: url('../public/ttf/poppins/poppins-medium.ttf');
+}
+
+@font-face {
+  font-family:
+    'Poppins SemiBold Italic', 'PoppinsSemiBoldItalic', 'Poppins-SemiBoldItalic';
+  src: url('../public/ttf/poppins/poppins-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Poppins ExtraBold Italic', 'PoppinsExtraBoldItalic',
+    'Poppins-ExtraBoldItalic';
+  src: url('../public/ttf/poppins/poppins-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins ExtraBold', 'PoppinsExtraBold', 'Poppins-ExtraBold';
+  src: url('../public/ttf/poppins/poppins-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Poppins Black Italic', 'PoppinsBlackItalic', 'Poppins-BlackItalic';
+  src: url('../public/ttf/poppins/poppins-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Regular', 'PoppinsRegular', 'Poppins-Regular';
+  src: url('../public/ttf/poppins/poppins-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Poppins Light Italic', 'PoppinsLightItalic', 'Poppins-LightItalic';
+  src: url('../public/ttf/poppins/poppins-lightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Bold', 'PoppinsBold', 'Poppins-Bold';
+  src: url('../public/ttf/poppins/poppins-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Black', 'PoppinsBlack', 'Poppins-Black';
+  src: url('../public/ttf/poppins/poppins-black.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Thin', 'PoppinsThin', 'Poppins-Thin';
+  src: url('../public/ttf/poppins/poppins-thin.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins SemiBold', 'PoppinsSemiBold', 'Poppins-SemiBold';
+  src: url('../public/ttf/poppins/poppins-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins Italic', 'PoppinsItalic', 'Poppins-Italic';
+  src: url('../public/ttf/poppins/poppins-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Poppins Medium Italic', 'PoppinsMediumItalic', 'Poppins-MediumItalic';
+  src: url('../public/ttf/poppins/poppins-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family: 'PT Sans Italic', 'PTSansItalic', 'PTSans-Italic';
+  src: url('../public/ttf/pt_sans/ptsans-italic.ttf');
+}
+
+@font-face {
+  font-family: 'PT Sans Bold Italic', 'PTSansBoldItalic', 'PTSans-BoldItalic';
+  src: url('../public/ttf/pt_sans/ptsans-bolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'PT Sans', 'PTSansRegular', 'PTSans-Regular';
+  src: url('../public/ttf/pt_sans/ptsans-regular.ttf');
+}
+
+@font-face {
+  font-family: 'PT Sans Bold', 'PTSansBold', 'PTSans-Bold';
+  src: url('../public/ttf/pt_sans/ptsans-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Thin Italic', 'RalewayThinItalic', 'Raleway-ThinItalic';
+  src: url('../public/ttf/raleway/raleway-italic-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Bold Italic', 'RalewayBoldItalic', 'Raleway-BoldItalic';
+  src: url('../public/ttf/raleway/static/raleway-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Raleway Medium Italic', 'RalewayMediumItalic', 'Raleway-MediumItalic';
+  src: url('../public/ttf/raleway/static/raleway-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Thin Italic', 'RalewayThinItalic', 'Raleway-ThinItalic';
+  src: url('../public/ttf/raleway/static/raleway-thinitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway ExtraLight', 'RalewayExtraLight', 'Raleway-ExtraLight';
+  src: url('../public/ttf/raleway/static/raleway-extralight.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Medium', 'RalewayMedium', 'Raleway-Medium';
+  src: url('../public/ttf/raleway/static/raleway-medium.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway SemiBold', 'RalewaySemiBold', 'Raleway-SemiBold';
+  src: url('../public/ttf/raleway/static/raleway-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway ExtraBold', 'RalewayExtraBold', 'Raleway-ExtraBold';
+  src: url('../public/ttf/raleway/static/raleway-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Raleway ExtraBold Italic', 'RalewayExtraBoldItalic',
+    'Raleway-ExtraBoldItalic';
+  src: url('../public/ttf/raleway/static/raleway-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Regular', 'RalewayRegular', 'Raleway-Regular';
+  src: url('../public/ttf/raleway/static/raleway-regular.ttf');
+}
+
+@font-face {
+  font-family:
+    'Raleway ExtraLight Italic', 'RalewayExtraLightItalic',
+    'Raleway-ExtraLightItalic';
+  src: url('../public/ttf/raleway/static/raleway-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Raleway SemiBold Italic', 'RalewaySemiBoldItalic', 'Raleway-SemiBoldItalic';
+  src: url('../public/ttf/raleway/static/raleway-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Light', 'RalewayLight', 'Raleway-Light';
+  src: url('../public/ttf/raleway/static/raleway-light.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Black', 'RalewayBlack', 'Raleway-Black';
+  src: url('../public/ttf/raleway/static/raleway-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Raleway Black Italic', 'RalewayBlackItalic', 'Raleway-BlackItalic';
+  src: url('../public/ttf/raleway/static/raleway-blackitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Raleway Light Italic', 'RalewayLightItalic', 'Raleway-LightItalic';
+  src: url('../public/ttf/raleway/static/raleway-lightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Thin', 'RalewayThin', 'Raleway-Thin';
+  src: url('../public/ttf/raleway/static/raleway-thin.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Italic', 'RalewayItalic', 'Raleway-Italic';
+  src: url('../public/ttf/raleway/static/raleway-italic.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Bold', 'RalewayBold', 'Raleway-Bold';
+  src: url('../public/ttf/raleway/static/raleway-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Raleway Thin', 'RalewayThin', 'Raleway-Thin';
+  src: url('../public/ttf/raleway/raleway-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Regular', 'WorkSansRegular', 'WorkSans-Regular';
+  src: url('../public/ttf/work_sans/worksans-variablefont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Regular', 'WorkSansRegular', 'WorkSans-Regular';
+  src: url('../public/ttf/work_sans/static/worksans-regular.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Light', 'WorkSansLight', 'WorkSans-Light';
+  src: url('../public/ttf/work_sans/static/worksans-light.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans ExtraBold', 'WorkSansExtraBold', 'WorkSans-ExtraBold';
+  src: url('../public/ttf/work_sans/static/worksans-extrabold.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans SemiBold Italic', 'WorkSansSemiBoldItalic',
+    'WorkSans-SemiBoldItalic';
+  src: url('../public/ttf/work_sans/static/worksans-semibolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans Medium Italic', 'WorkSansMediumItalic', 'WorkSans-MediumItalic';
+  src: url('../public/ttf/work_sans/static/worksans-mediumitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans Bold Italic', 'WorkSansBoldItalic', 'WorkSans-BoldItalic';
+  src: url('../public/ttf/work_sans/static/worksans-bolditalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans ExtraLight', 'WorkSansExtraLight', 'WorkSans-ExtraLight';
+  src: url('../public/ttf/work_sans/static/worksans-extralight.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans Thin Italic', 'WorkSansThinItalic', 'WorkSans-ThinItalic';
+  src: url('../public/ttf/work_sans/static/worksans-thinitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans ExtraLight Italic', 'WorkSansExtraLightItalic',
+    'WorkSans-ExtraLightItalic';
+  src: url('../public/ttf/work_sans/static/worksans-extralightitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Medium', 'WorkSansMedium', 'WorkSans-Medium';
+  src: url('../public/ttf/work_sans/static/worksans-medium.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans SemiBold', 'WorkSansSemiBold', 'WorkSans-SemiBold';
+  src: url('../public/ttf/work_sans/static/worksans-semibold.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Italic', 'WorkSansItalic', 'WorkSans-Italic';
+  src: url('../public/ttf/work_sans/static/worksans-italic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans Black Italic', 'WorkSansBlackItalic', 'WorkSans-BlackItalic';
+  src: url('../public/ttf/work_sans/static/worksans-blackitalic.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Thin', 'WorkSansThin', 'WorkSans-Thin';
+  src: url('../public/ttf/work_sans/static/worksans-thin.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Black', 'WorkSansBlack', 'WorkSans-Black';
+  src: url('../public/ttf/work_sans/static/worksans-black.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans Light Italic', 'WorkSansLightItalic', 'WorkSans-LightItalic';
+  src: url('../public/ttf/work_sans/static/worksans-lightitalic.ttf');
+}
+
+@font-face {
+  font-family:
+    'Work Sans ExtraBold Italic', 'WorkSansExtraBoldItalic',
+    'WorkSans-ExtraBoldItalic';
+  src: url('../public/ttf/work_sans/static/worksans-extrabolditalic.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Bold', 'WorkSansBold', 'WorkSans-Bold';
+  src: url('../public/ttf/work_sans/static/worksans-bold.ttf');
+}
+
+@font-face {
+  font-family: 'Work Sans Italic', 'WorkSansItalic', 'WorkSans-Italic';
+  src: url('../public/ttf/work_sans/worksans-italic-variablefont_wght.ttf');
+}
