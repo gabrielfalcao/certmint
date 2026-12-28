@@ -3,11 +3,20 @@ name = "certmint"
 version = "0.0.1"
 description = "mints TLS certificates"
 readme = "README.md"
-homepage = "https://crates.io/crates/whitebox"
-license = "MIT OR Apache-2.0"
+license = "GPL-3.0-only"
 edition = "2024"
 autoexamples = false
 autobenches = false
+homepage = "https://crates.io/crates/certmint"
+documentation = "https://docs.rs/certmint"
+repository = "https://github.com/gabrielfalcao/certmint"
+
+keywords = ["TLS", "SSL", "certificate-authority", "system"]
+authors = ["Gabriel DeMoura <gabrielteratos@gmail.com>"]
+categories = ["command-line-interface"]
+# default-run = "hex-to-bin"
+# # default-run = "terminal-info"
+# # default-run = "contrast"
 # categories = [] # https://crates.io/category_slugs
 
 [package.metadata]
