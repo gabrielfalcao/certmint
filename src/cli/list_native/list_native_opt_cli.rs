@@ -12,12 +12,12 @@ use clap::{ArgAction, Parser, Subcommand};
 use iocore::Path;
 use rcgen::string::Ia5String;
 use rcgen::{
-    BasicConstraints, Certificate, CertificateParams, CidrSubnet,
-    CustomExtension, DistinguishedName, DnType, DnValue,
-    ExtendedKeyUsagePurpose, GeneralSubtree, IsCa, Issuer, KeyIdMethod,
-    KeyPair, KeyUsagePurpose, NameConstraints, PublicKeyData, SanType,
-    SerialNumber, SignatureAlgorithm, SigningKey,
+    BasicConstraints, Certificate, CertificateParams, CidrSubnet, CustomExtension,
+    DistinguishedName, DnType, DnValue, ExtendedKeyUsagePurpose, GeneralSubtree, IsCa, Issuer,
+    KeyIdMethod, KeyPair, KeyUsagePurpose, NameConstraints, PublicKeyData, SanType, SerialNumber,
+    SignatureAlgorithm, SigningKey,
 };
+use slugify_filenames::slugify;
 //use rustls_aws_lc_rs::DEFAULT_PROVIDER;
 use rustls::Stream;
 // use rustls::crypto::Identity;
@@ -26,7 +26,7 @@ use rustls::pki_types::pem::PemObject;
 use rustls::{ServerConfig, ServerConnection};
 use rustls_native_certs::load_native_certs;
 // use rustls_pki_types::{pem::PemObject, CertificateDer};
-use rustls_pemfile::{Item, read_one};
+use rustls_pemfile::{read_one, Item};
 use rustls_pki_types::CertificateDer;
 use sanitation::SString;
 use time::OffsetDateTime;
@@ -34,18 +34,15 @@ use x509_parser::prelude::{FromDer, X509Certificate};
 
 use crate::dispatch::{ArgsDispatcher, ParserDispatcher, SubcommandDispatcher};
 use crate::{
-    CertGenInputOpts, Error, Exit, Result, days_to_seconds, display_der_file,
-    display_pem_file, display_x509_certificate, dn_type_to_string,
-    dn_value_to_string, parse_hexadecimal_string_into_bytes,
-    parse_offset_datetime_rfc3339, slugify,
+    days_to_seconds, display_der_file, display_pem_file, display_x509_certificate,
+    dn_type_to_string, dn_value_to_string, parse_hexadecimal_string_into_bytes,
+    parse_offset_datetime_rfc3339, CertGenInputOpts, Error, Exit, Result,
 };
 
 #[derive(Parser, Debug, Clone)]
 pub struct ListNativeOptCli {}
-impl ListNativeOptCli
-{
-    pub fn display(&self) -> Result<()>
-    {
+impl ListNativeOptCli {
+    pub fn display(&self) -> Result<()> {
         // env vars:
         //
         // SSL_CERT_FILE     File containing an arbitrary number of certificates in PEM format.
@@ -65,18 +62,15 @@ impl ListNativeOptCli
             return validity.time_to_expiration();
         });
         sorted_list.reverse();
-        for x509 in &sorted_list
-        {
+        for x509 in &sorted_list {
             display_x509_certificate(&x509)?;
             // result.push(x509.clone());
         }
         Ok(())
     }
 }
-impl ArgsDispatcher<Error> for ListNativeOptCli
-{
-    fn dispatch(&self) -> Result<()>
-    {
+impl ArgsDispatcher<Error> for ListNativeOptCli {
+    fn dispatch(&self) -> Result<()> {
         self.display()?;
         Ok(())
     }

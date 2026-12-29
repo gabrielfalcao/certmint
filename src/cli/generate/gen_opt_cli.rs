@@ -7,25 +7,23 @@ use clap::{ArgAction, Parser, Subcommand};
 use iocore::Path;
 use rcgen::string::Ia5String;
 use rcgen::{
-    BasicConstraints, Certificate, CertificateParams, CidrSubnet,
-    CustomExtension, DistinguishedName, DnType, DnValue,
-    ExtendedKeyUsagePurpose, GeneralSubtree, IsCa, Issuer, KeyIdMethod,
-    KeyPair, KeyUsagePurpose, NameConstraints, PublicKeyData, SanType,
-    SerialNumber, SignatureAlgorithm, SigningKey,
+    BasicConstraints, Certificate, CertificateParams, CidrSubnet, CustomExtension,
+    DistinguishedName, DnType, DnValue, ExtendedKeyUsagePurpose, GeneralSubtree, IsCa, Issuer,
+    KeyIdMethod, KeyPair, KeyUsagePurpose, NameConstraints, PublicKeyData, SanType, SerialNumber,
+    SignatureAlgorithm, SigningKey,
 };
 use sanitation::SString;
 use time::OffsetDateTime;
 
 use crate::dispatch::{ArgsDispatcher, ParserDispatcher, SubcommandDispatcher};
 use crate::{
-    CertGenInputOpts, Error, Exit, Result, days_to_seconds, dn_type_to_string,
-    dn_value_to_string, parse_hexadecimal_string_into_bytes,
-    parse_offset_datetime_rfc3339, slugify,
+    days_to_seconds, dn_type_to_string, dn_value_to_string, parse_hexadecimal_string_into_bytes,
+    parse_offset_datetime_rfc3339, CertGenInputOpts, Error, Exit, Result,
 };
+use slugify_filenames::slugify;
 
 #[derive(Parser, Debug, Clone)]
-pub struct GenOptCli
-{
+pub struct GenOptCli {
     #[arg(
         long = "ca-pem",
         help = "path to .pem file of CA certificate",
@@ -65,97 +63,75 @@ pub struct GenOptCli
     #[clap(flatten)]
     input: CertGenInputOpts,
 }
-impl GenOptCli
-{
-    pub fn distinguished_output_filename(
-        &self,
-        params: &CertificateParams,
-    ) -> String
-    {
+impl GenOptCli {
+    pub fn distinguished_output_filename(&self, params: &CertificateParams) -> String {
         let name = params
             .distinguished_name
             .iter()
             .map(|(dn_type, dn_value)| {
-                let dn_type = slugify(&dn_type_to_string(dn_type));
-                let dn_value = slugify(&dn_value_to_string(dn_value));
+                let dn_type = slugify(&dn_type_to_string(dn_type)).unwrap();
+                let dn_value = slugify(&dn_value_to_string(dn_value)).unwrap();
                 format!("{dn_type}-{dn_value}")
             })
             .collect::<String>();
         name
     }
 
-    pub fn output_file_path(&self, params: &CertificateParams) -> Path
-    {
-        let base_path = if let Some(string) = self.base_output_path.clone()
-        {
+    pub fn output_file_path(&self, params: &CertificateParams) -> Path {
+        let base_path = if let Some(string) = self.base_output_path.clone() {
             let path = Path::new(&string);
-            if path.is_dir()
-                || !path.exists() && string.contains(MAIN_SEPARATOR_STR)
-            {
+            if path.is_dir() || !path.exists() && string.contains(MAIN_SEPARATOR_STR) {
                 path
-            }
-            else
-            {
+            } else {
                 return path;
             }
-        }
-        else
-        {
+        } else {
             Path::cwd()
         };
         base_path.join(self.input.domain_slug())
     }
 
-    pub fn read_ca_key(&self) -> Result<KeyPair>
-    {
-        let ca_key_path = self.issuer_key_path.clone().ok_or_else(|| {
-            Error::RuntimeError(format!("--ca-key not provided"))
-        })?;
-        if !ca_key_path.exists()
-        {
+    pub fn read_ca_key(&self) -> Result<KeyPair> {
+        let ca_key_path = self
+            .issuer_key_path
+            .clone()
+            .ok_or_else(|| Error::RuntimeError(format!("--ca-key not provided")))?;
+        if !ca_key_path.exists() {
             return Err(Error::RuntimeError(format!(
                 "--ca-key file does not exist: {ca_key_path}",
             )));
         }
-        if !ca_key_path.try_canonicalize().is_file()
-        {
+        if !ca_key_path.try_canonicalize().is_file() {
             return Err(Error::RuntimeError(format!(
                 "--ca-key path is not a file: {ca_key_path}",
             )));
         }
         let pem_bytes = ca_key_path.read_bytes().map_err(|error| {
-            Error::RuntimeError(format!(
-                "--ca-key cannot read file {ca_key_path}: {error}",
-            ))
+            Error::RuntimeError(format!("--ca-key cannot read file {ca_key_path}: {error}",))
         })?;
         let pem_string = SString::new(&pem_bytes).safe()?;
         Ok(KeyPair::from_pem(&pem_string)?)
     }
 
-    pub fn issuer<'c>(&self) -> Result<(Issuer<'c, KeyPair>, KeyPair)>
-    {
-        let ca_pem_path = self.issuer_pem_path.clone().ok_or_else(|| {
-            Error::RuntimeError(format!("--ca-pem not provided"))
-        })?;
-        if !ca_pem_path.exists()
-        {
+    pub fn issuer<'c>(&self) -> Result<(Issuer<'c, KeyPair>, KeyPair)> {
+        let ca_pem_path = self
+            .issuer_pem_path
+            .clone()
+            .ok_or_else(|| Error::RuntimeError(format!("--ca-pem not provided")))?;
+        if !ca_pem_path.exists() {
             return Err(Error::RuntimeError(format!(
                 "--ca-pem file does not exist: {ca_pem_path}",
             )));
         }
-        if !ca_pem_path.try_canonicalize().is_file()
-        {
+        if !ca_pem_path.try_canonicalize().is_file() {
             return Err(Error::RuntimeError(format!(
                 "--ca-pem path is not a file: {ca_pem_path}",
             )));
         }
         let pem_string = ca_pem_path.read().map_err(|error| {
-            Error::RuntimeError(format!(
-                "--ca-pem cannot read file {ca_pem_path}: {error}",
-            ))
+            Error::RuntimeError(format!("--ca-pem cannot read file {ca_pem_path}: {error}",))
         })?;
-        let issuer =
-            Issuer::from_ca_cert_pem(pem_string.as_str(), self.read_ca_key()?)?;
+        let issuer = Issuer::from_ca_cert_pem(pem_string.as_str(), self.read_ca_key()?)?;
         Ok((issuer, self.read_ca_key()?))
     }
 
@@ -163,24 +139,18 @@ impl GenOptCli
         &self,
         cert_params: &CertificateParams,
         key_pair: &KeyPair,
-    ) -> Result<Certificate>
-    {
-        let certificate = if self.input.self_signed
-        {
+    ) -> Result<Certificate> {
+        let certificate = if self.input.self_signed {
             cert_params.self_signed(key_pair)?
-        }
-        else
-        {
+        } else {
             let (issuer, issuer_key_pair) = self.issuer()?;
             cert_params.signed_by(&issuer_key_pair, &issuer)?
         };
         Ok(certificate)
     }
 }
-impl ArgsDispatcher<Error> for GenOptCli
-{
-    fn dispatch(&self) -> Result<()>
-    {
+impl ArgsDispatcher<Error> for GenOptCli {
+    fn dispatch(&self) -> Result<()> {
         let cert_params = self.input.cert_params()?;
 
         let key_pair = self.input.generate_key_pair()?;
@@ -191,38 +161,22 @@ impl ArgsDispatcher<Error> for GenOptCli
         let key_pair_pem_path = self
             .output_file_path(&cert_params)
             .with_extension(".keypair.pem");
-        let base_output_path = self
-            .output_file_path(&cert_params)
-            .with_extension(".pem");
+        let base_output_path = self.output_file_path(&cert_params).with_extension(".pem");
 
-        let cert_type = if self.input.server_auth
-        {
+        let cert_type = if self.input.server_auth {
             "server"
-        }
-        else if self.input.client_auth
-        {
+        } else if self.input.client_auth {
             "client"
-        }
-        else
-        {
+        } else {
             "any"
         };
-        let cert_signed_type = if self.input.self_signed
-        {
+        let cert_signed_type = if self.input.self_signed {
             "self-signed"
-        }
-        else
-        {
+        } else {
             "ca-signed"
         };
-        for path in [
-            &key_pair_pem_path,
-            &public_key_pem_path,
-            &base_output_path,
-        ]
-        {
-            if path.exists() && !self.force
-            {
+        for path in [&key_pair_pem_path, &public_key_pem_path, &base_output_path] {
+            if path.exists() && !self.force {
                 eprintln!("{path} already exists");
                 std::process::exit(1);
             }
@@ -248,8 +202,7 @@ impl ArgsDispatcher<Error> for GenOptCli
                 ))
             })?;
 
-        let key_pair_pem =
-            SString::new(key_pair.serialize_pem().as_bytes()).safe()?;
+        let key_pair_pem = SString::new(key_pair.serialize_pem().as_bytes()).safe()?;
         key_pair_pem_path
             .write(key_pair_pem.as_bytes())
             .map(|path| {
@@ -276,8 +229,7 @@ impl ArgsDispatcher<Error> for GenOptCli
         let pem_string = key_pair_pem_path.read()?;
         let pair_copy = KeyPair::from_pem(&pem_string)?;
 
-        let public_key_pem =
-            SString::new(key_pair.public_key_pem().as_bytes()).safe()?;
+        let public_key_pem = SString::new(key_pair.public_key_pem().as_bytes()).safe()?;
         public_key_pem_path
             .write(public_key_pem.as_bytes())
             .map(|path| {

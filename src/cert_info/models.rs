@@ -1,8 +1,7 @@
 use serde::{Deserialize, Serialize};
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
-pub struct CertificateInformation
-{
+pub struct CertificateInformation {
     pub public_key: String,
     pub is_ca: bool,
     pub issuer: CertificateIssuerInformation,
@@ -10,8 +9,7 @@ pub struct CertificateInformation
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
-pub struct CertificateIssuerInformation
-{
+pub struct CertificateIssuerInformation {
     pub issuer_common_names: Vec<String>,
     pub issuer_countries: Vec<String>,
     pub issuer_emails: Vec<String>,
@@ -23,8 +21,7 @@ pub struct CertificateIssuerInformation
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
-pub struct CertificateExtensionInformation
-{
+pub struct CertificateExtensionInformation {
     // https://docs.rs/x509-parser/latest/x509_parser/extensions/enum.ParsedExtension.html
     authority_key_identifier: Vec<String>,
     subject_key_identifier: Vec<String>,

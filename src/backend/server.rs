@@ -16,16 +16,11 @@ use std::sync::Arc;
 use rustls::pki_types::pem::PemObject;
 use rustls::pki_types::{CertificateDer, PrivateKeyDer};
 
-fn main() -> Result<(), Box<dyn StdError>>
-{
+fn main() -> Result<(), Box<dyn StdError>> {
     let mut args = env::args();
     args.next();
-    let cert_file = args
-        .next()
-        .expect("missing certificate file argument");
-    let private_key_file = args
-        .next()
-        .expect("missing private key file argument");
+    let cert_file = args.next().expect("missing certificate file argument");
+    let private_key_file = args.next().expect("missing private key file argument");
 
     let certs = CertificateDer::pem_file_iter(cert_file)
         .unwrap()

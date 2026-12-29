@@ -7,33 +7,23 @@ use tokio::io::{AsyncReadExt, AsyncWriteExt};
 use crate::cli::commands::ServerOpt;
 use crate::dispatch::{ArgsDispatcher, ParserDispatcher, SubcommandDispatcher};
 use crate::server::main;
-use crate::{Error, Exit, Result, setup};
+use crate::{setup, Error, Exit, Result};
 
 #[derive(Parser, Debug, Clone)]
-#[command(
-    author,
-    version,
-    about,
-    long_about = "certmint command-line"
-)]
-pub struct Application
-{
+#[command(author, version, about, long_about = "certmint command-line")]
+pub struct Application {
     #[command(subcommand)]
     command: TopLevelCommand,
 }
 
-impl Application
-{
-    pub fn command(&self) -> TopLevelCommand
-    {
+impl Application {
+    pub fn command(&self) -> TopLevelCommand {
         self.command.clone()
     }
 }
 
-impl ParserDispatcher<Error> for Application
-{
-    fn dispatch(&self) -> Result<()>
-    {
+impl ParserDispatcher<Error> for Application {
+    fn dispatch(&self) -> Result<()> {
         self.command.dispatch()?;
 
         Ok(())
@@ -41,16 +31,12 @@ impl ParserDispatcher<Error> for Application
 }
 
 #[derive(Subcommand, Debug, Clone)]
-pub enum TopLevelCommand
-{
+pub enum TopLevelCommand {
     Server(ServerOpt),
 }
-impl SubcommandDispatcher<Error> for TopLevelCommand
-{
-    fn dispatch(&self) -> Result<()>
-    {
-        match self
-        {
+impl SubcommandDispatcher<Error> for TopLevelCommand {
+    fn dispatch(&self) -> Result<()> {
+        match self {
             TopLevelCommand::Server(op) => op.dispatch()?,
         }
         Ok(())

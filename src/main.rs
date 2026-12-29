@@ -1,6 +1,5 @@
 use certmint::{Cli, Exit, ParserDispatcher};
 
-fn main() -> Exit
-{
+fn main() -> Exit {
     Cli::main()
 }

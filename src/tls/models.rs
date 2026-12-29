@@ -2,27 +2,22 @@ use std::cmp::{Ord, Ordering, PartialOrd};
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 pub struct Oid(pub &'static str);
-impl Oid
-{
-    pub fn into_parts(&self, length: usize) -> Vec<u32>
-    {
+impl Oid {
+    pub fn into_parts(&self, length: usize) -> Vec<u32> {
         let mut value = self.to_vec();
         let mut index = value.len() - 1;
-        while index < length
-        {
+        while index < length {
             value.push(0);
             index += 1;
         }
         value
     }
 
-    pub fn len(&self) -> usize
-    {
+    pub fn len(&self) -> usize {
         self.0.split('.').count()
     }
 
-    pub fn to_vec(&self) -> Vec<u32>
-    {
+    pub fn to_vec(&self) -> Vec<u32> {
         let mut result = Vec::<u32>::new();
 
         for (index, item) in self
@@ -32,20 +27,14 @@ impl Oid
             .map(|s| u32::from_str_radix(s, 10))
             .enumerate()
         {
-            match item
-            {
-                Ok(num) =>
-                {
+            match item {
+                Ok(num) => {
                     result.push(num);
-                },
-                Err(error) =>
-                {
-                    eprintln!(
-                        "failed to split #{index} item in {value}",
-                        value = self.0
-                    );
+                }
+                Err(error) => {
+                    eprintln!("failed to split #{index} item in {value}", value = self.0);
                     continue;
-                },
+                }
             }
         }
         result
@@ -78,10 +67,8 @@ impl PartialOrd for Oid
         // Some(result)
     }
 }
-impl Ord for Oid
-{
-    fn cmp(&self, other: &Self) -> Ordering
-    {
+impl Ord for Oid {
+    fn cmp(&self, other: &Self) -> Ordering {
         let self_len = self.len();
         let other_len = other.len();
         let length = std::cmp::max(self_len, other_len);
@@ -126,32 +113,26 @@ impl Ord for Oid
         // result
     }
 }
-impl std::fmt::Display for Oid
-{
-    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result
-    {
+impl std::fmt::Display for Oid {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "{}", self.0)
     }
 }
-impl std::fmt::Debug for Oid
-{
-    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result
-    {
+impl std::fmt::Debug for Oid {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "Oid(\"{}\")", self.0)
     }
 }
 
 #[cfg(test)]
-mod tests
-{
+mod tests {
     use k9::assert_equal;
 
     use super::Oid;
     use crate::{Error, Result};
 
     #[test]
-    fn test_order() -> Result<()>
-    {
+    fn test_order() -> Result<()> {
         let basic_constraints = Oid("2.5.29.19");
         let crl_number = Oid("2.5.29.20");
         let crl_reason = Oid("2.5.29.21");

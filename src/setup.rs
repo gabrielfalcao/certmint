@@ -8,8 +8,7 @@ use tracing_subscriber::prelude::*;
 use crate::dispatch::{ArgsDispatcher, ParserDispatcher, SubcommandDispatcher};
 use crate::{Error, Exit, Result};
 
-pub fn setup() -> Result<()>
-{
+pub fn setup() -> Result<()> {
     better_panic::install();
 
     // color_backtrace::install();
@@ -21,31 +20,25 @@ pub fn setup() -> Result<()>
 
     Ok(())
 }
-fn fern_color_from_rgb_triple(r: u8, g: u8, b: u8) -> Color
-{
+fn fern_color_from_rgb_triple(r: u8, g: u8, b: u8) -> Color {
     Color::TrueColor { r, g, b }
 }
-fn setup_tracing()
-{
+fn setup_tracing() {
     tracing_subscriber::registry()
         .with(
             tracing_subscriber::EnvFilter::try_from_default_env()
-                .unwrap_or_else(|_| {
-                    format!("{}=debug", env!("CARGO_CRATE_NAME")).into()
-                }),
+                .unwrap_or_else(|_| format!("{}=debug", env!("CARGO_CRATE_NAME")).into()),
         )
         .with(tracing_subscriber::fmt::layer())
         .init();
 }
-fn setup_rustls_provider() -> Result<()>
-{
+fn setup_rustls_provider() -> Result<()> {
     rustls::crypto::ring::default_provider()
         .install_default()
         .expect("Failed to install rustls crypto provider");
     Ok(())
 }
-fn setup_logging() -> Result<()>
-{
+fn setup_logging() -> Result<()> {
     let colors = ColoredLevelConfig::new()
         .info(fern_color_from_rgb_triple(225, 255, 91))
         .warn(fern_color_from_rgb_triple(255, 224, 82)) //Color::Yellow)

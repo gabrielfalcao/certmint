@@ -8,14 +8,13 @@
 //! Note that `unwrap()` is used to deal with networking errors; this is not something
 //! that is sensible outside of example code.
 
-use std::io::{Read, Write, stdout};
+use std::io::{stdout, Read, Write};
 use std::net::TcpStream;
 use std::sync::Arc;
 
 use rustls::RootCertStore;
 
-fn main()
-{
+fn main() {
     let root_store = RootCertStore {
         roots: webpki_roots::TLS_SERVER_ROOTS.into(),
     };
@@ -27,8 +26,7 @@ fn main()
     config.key_log = Arc::new(rustls::KeyLogFile::new());
 
     let server_name = "www.rust-lang.org".try_into().unwrap();
-    let mut conn =
-        rustls::ClientConnection::new(Arc::new(config), server_name).unwrap();
+    let mut conn = rustls::ClientConnection::new(Arc::new(config), server_name).unwrap();
     let mut sock = TcpStream::connect("www.rust-lang.org:443").unwrap();
     let mut tls = rustls::Stream::new(&mut conn, &mut sock);
     tls.write_all(
