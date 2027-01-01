@@ -16,8 +16,10 @@ declare -- domain_name="t1-g.internal"
 declare -- ca_cert_filename="${domain_name/./-}.pem"
 
 declare -a gen_command=(
-    cargo run -q -- gen
+    cargo run -- gen
     --ca
+    # --ca-pem t1.ca.pem
+    # --ca-key t1.ca.key
     --self-signed
     --organization-name 'T1-G'
     --common-name 'Internal Trust Services'
