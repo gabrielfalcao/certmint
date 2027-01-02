@@ -13,7 +13,7 @@ declare -- script_path="$(2>/dev/random 1>/dev/random cd "$(dirname "${BASH_SOUR
 # '54:68:65:01:D4:9E:21:12:C5:24:24:FF:20:4C:33:33:54:20:47'
 
 declare -- domain_name="t1-g.internal"
-declare -- ca_cert_filename="${domain_name/./-}.pem"
+declare -- ca_cert_filename="t1-g.pem"
 
 declare -a gen_command=(
     cargo run -- gen
@@ -51,4 +51,4 @@ else
     1>&2 echo -e "\x1b[1;38;2;234;105;48mnot generating \x1b[1;38;2;240;210;122mca cert because file already exists: \x1b[1;38;2;88;126;240m${ca_cert_filename}\x1b[0m"
 fi
 
-#${info_command[@]}
+${info_command[@]}
