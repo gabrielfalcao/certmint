@@ -51,4 +51,4 @@ else
     1>&2 echo -e "\x1b[1;38;2;234;105;48mnot generating \x1b[1;38;2;240;210;122mca cert because file already exists: \x1b[1;38;2;88;126;240m${ca_cert_filename}\x1b[0m"
 fi
 
-${info_command[@]}
+#${info_command[@]}
